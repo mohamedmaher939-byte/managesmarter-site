@@ -13,6 +13,7 @@ Owner: Mohamed Maher (non-coder, Chromebook + iPhone). Reply in Egyptian Arabic,
 Static HTML on Cloudflare (a push to `main` deploys in 1–2 min). No build step.
 - `index.html` — home (single file, ~110 KB: CSS, markup, i18n data, scripts).
 - `services/`, `dalelak/`, `privacy/`, `cezeri-competitions/` — separate pages, each its own `index.html`.
+- `ikamet/` — unlisted one-page ad (Maher's personal service: helping Syrians in Türkiye convert the kimlik to a residence permit). Trilingual ar/tr/en, tap-to-call + WhatsApp (+90 553 555 43 61), own link-preview image `ikamet/og.jpg`. Not in sitemap and not linked from the home page on purpose (different audience from the school product). Keep its claims to what Maher states; no prices, guarantees or success numbers.
 - `assets/` — images, film clips (`film/`), social cards (`social/`), `registry.json` (asset registry: add every new asset there).
 - `_headers` — strict CSP (scripts self + inline + Cloudflare insights; styles self + Google Fonts; images self + data:; connect self; `form-action 'self'`). New external origins need a deliberate `_headers` change.
 - `robots.txt`, `sitemap.xml` — update when a page is added.
