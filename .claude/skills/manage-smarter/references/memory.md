@@ -6,6 +6,9 @@
 - Contact facts for the main brand are in `managesmarter-magic/SKILL.md`.
 - A logo concept for the ikamet service was drawn (doorway arch + dome and minarets, navy/gold, name "إقامة إسطنبول"); files were sent in chat, not yet added to the site.
 
+## Decision on naming (Nov 27 2026)
+- Maher decided to KEEP the name "Manage Smarter" and the domains as they are. Do not suggest a rename unless he reopens it. If he does: change the visible name first, keep the domains, and add any new domain later with redirects (printed QR codes point to the app domain).
+
 ## Preferences learned (apply everywhere, same as the private skill)
 - Arabic by default; trilingual only when the audience needs it. "خليها عربي بس" = remove other languages and the language switch.
 - Premium look = dark/gold or navy/gold, big clear call-to-action, elegant icons, subtle motion, mobile first.
