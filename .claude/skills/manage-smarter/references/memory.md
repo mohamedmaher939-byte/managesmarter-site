@@ -1,7 +1,7 @@
 # Memory (public-safe). Update, do not just append.
 
 ## Site facts
-- Static HTML on Cloudflare; a push to `main` deploys in 1-2 min. Pages: home (`index.html`, ar/tr/en via a JS dictionary), `/services/`, `/dalelak/`, `/privacy/`, `/cezeri-competitions/`, `/cas/`, and the unlisted `/ikamet/`.
+- Static HTML on Cloudflare; a push to `main` deploys in 1-2 min. Pages: home (`index.html`, ar/tr/en via a JS dictionary), `/services/`, `/dalelak/`, `/privacy/`, a competitions page, `/cas/`, and the unlisted `/ikamet/`.
 - `/ikamet/` = Maher's personal service ad (helping Syrians in Türkiye turn the kimlik into a residence permit): Arabic only (his request), premium navy and gold, tap-to-call and WhatsApp (0553 555 43 61), link-preview image `ikamet/og.jpg` (1200x630), not in the sitemap and not linked from home on purpose. No prices, guarantees or success numbers; includes a small eligibility disclaimer.
 - Contact facts for the main brand are in `managesmarter-magic/SKILL.md`.
 - A logo concept for the ikamet service was drawn (doorway arch + dome and minarets, navy/gold, name "إقامة إسطنبول"); files were sent in chat, not yet added to the site.
