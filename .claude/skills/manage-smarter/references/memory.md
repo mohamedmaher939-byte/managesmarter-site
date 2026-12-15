@@ -6,6 +6,9 @@
 - Contact facts for the main brand are in `managesmarter-magic/SKILL.md`.
 - A logo concept for the ikamet service was drawn (doorway arch + dome and minarets, navy/gold, name "إقامة إسطنبول"); files were sent in chat, not yet added to the site.
 
+## Positioning (Dec 15 2026)
+- Manage Smarter is now pitched as running ANY organization (schools, companies, clinics, pharmacies, agencies), on the same domain. Only schools are live; other sectors stay marked "launching soon" until built. Work Hub (companies/sales) is a module inside the platform, not its own domain.
+
 ## Decision on naming (Nov 27 2026)
 - Maher decided to KEEP the name "Manage Smarter" and the domains as they are. Do not suggest a rename unless he reopens it. If he does: change the visible name first, keep the domains, and add any new domain later with redirects (printed QR codes point to the app domain).
 

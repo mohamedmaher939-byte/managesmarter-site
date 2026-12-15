@@ -20,9 +20,9 @@ Static HTML on Cloudflare (a push to `main` deploys in 1–2 min). No build step
 The product itself (the school platform) is at `https://app.managesmarter.app`; pricing/quote builder at `https://app.managesmarter.app/pricing/`.
 
 ## How the home page works
-- Language switch ع / TR / EN. Text is filled from a JS object `D`: `key:["arabic","english","turkish"]`, and elements carry `data-i="key"`. `paint()` sets text, `lang`, `dir`, title. **Every visible string needs all three languages.**
+- Language switch ع / TR / EN. Text is filled from a JS object `D`: `key:["arabic","english","turkish"]` (plus arrays `S`, `core`, `ba`, `trust`, `types` in the same order), and elements carry `data-i="key"`. `paint()` sets text, `lang`, `dir`, title. **Every visible string needs all three languages.**
 - Placeholders use `data-ph="key"`.
-- Sections in order: hero (phone tour) → `#systems` → `#ba` (before/after) → `#how` → trust → `#who` (+ privacy note) → `#faq` → film → `#pricing` (3 plans, "from $300/yr", free-service note, link to full pricing) → `#contact` (WhatsApp, email, quote form) → footer (privacy link).
+- Sections in order (Dec 2026 redesign, multi-sector): hero (canvas network + live app mock cycling sectors) → marquee → `#sectors` → `#core` (bento) → before/after → `#how` → trust → `#pricing` (schools from $300/yr + link to full pricing; companies monthly plans, no numbers yet; groups) → `#contact` (WhatsApp, email, form) → footer. Sector, core, before/after and trust content live in JS arrays of [ar,en,tr].
 - Quote form builds a WhatsApp/mail message in the browser (`wa.me/905432295764`, `mailto:info@managesmarter.app`). It stores nothing and has no backend.
 - Dark film background is the identity; keep text contrast high (muted text ≥ `#C6DAD3` on the dark base).
 

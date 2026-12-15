@@ -3,1552 +3,405 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manage Smarter — إدارة مدرسية في مكان واحد</title>
-<meta name="description" content="منصة تجمع أنظمة تشغيل المدرسة — الأنشطة والتقويم، الانضباط، التسجيل ومتابعة أولياء الأمور، ومهام المعلمين — في مكان واحد بثلاث لغات.">
+<title>Manage Smarter — إدارة مؤسستك في مكان واحد</title>
+<meta name="description" content="منصة واحدة لإدارة أي مؤسسة: مدارس، شركات، عيادات، صيدليات ووكالات تسويق. التقويم والمهام والصلاحيات والتقارير، وقالب جاهز لكل قطاع، بثلاث لغات.">
 <link rel="canonical" href="https://managesmarter.app/">
-<meta name="theme-color" content="#07120F">
+<meta name="theme-color" content="#06100d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Manage Smarter">
-<meta property="og:title" content="Manage Smarter — إدارة مدرسية في مكان واحد">
-<meta property="og:description" content="الأنشطة والتقويم، الانضباط، أولياء الأمور والمهام في منصة واحدة بثلاث لغات. جرّب النظام الآن بدون تسجيل.">
+<meta property="og:title" content="Manage Smarter — إدارة مؤسستك في مكان واحد">
+<meta property="og:description" content="مدارس، شركات، عيادات، صيدليات ووكالات تسويق: إدارة مفصّلة على طريقة عمل مؤسستك، في منصة واحدة بثلاث لغات.">
 <meta property="og:url" content="https://managesmarter.app/">
 <meta property="og:image" content="https://managesmarter.app/assets/social/li-01-intro.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Manage Smarter","url":"https://managesmarter.app/","email":"info@managesmarter.app","telephone":"+905432295764","logo":"https://managesmarter.app/assets/social/li-01-intro.jpg"},{"@type":"SoftwareApplication","name":"Manage Smarter","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":["ar","en","tr"],"url":"https://managesmarter.app/","offers":{"@type":"Offer","priceCurrency":"USD","price":"300","description":"Yearly subscription per system, from USD 300"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Manage Smarter","url":"https://managesmarter.app/","email":"info@managesmarter.app","telephone":"+905432295764","logo":"https://managesmarter.app/assets/social/li-01-intro.jpg"},{"@type":"SoftwareApplication","name":"Manage Smarter","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en","tr"],"url":"https://managesmarter.app/","offers":{"@type":"Offer","priceCurrency":"USD","price":"300","description":"Schools: yearly subscription per system, from USD 300"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#EDF0EC; --surface:#FFFFFF; --veil:#E3E8E2;
-  --ink:#16302B; --body:#4B5F58;
-  --muted:#78908A;
-  --pine:#2E6B5E; --pine-2:#3E8C7A; --pine-ink:#12433A;
-  --amber:#C08434; --amber-soft:#F3E6D2;
-  --line:#D7DED8;
-  --rad:14px;
-  --maxw:1120px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{overflow-x:clip}
-body{
-  background:var(--bg); color:var(--body);
-  font-family:"Tajawal","Rubik",system-ui,sans-serif;
-  font-size:16.5px; line-height:1.75; -webkit-font-smoothing:antialiased;
-}
-h1,h2,h3,.mark,.price b,nav a{font-family:"Rubik","Tajawal",system-ui,sans-serif}
-h1,h2,h3{color:var(--ink); font-weight:600; line-height:1.2; letter-spacing:-.015em}
-h1{font-size:clamp(30px,5.2vw,52px); line-height:1.12; letter-spacing:-.03em}
-[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] .mark{letter-spacing:0}
-[dir="rtl"] h1{line-height:1.25}
-h2{font-size:clamp(23px,3.2vw,33px); margin-bottom:14px}
-h3{font-size:18.5px; margin-bottom:6px}
-p{max-width:62ch}
-a{color:inherit}
-img,svg{display:block;max-width:100%}
-:focus-visible{outline:2.5px solid var(--amber);outline-offset:3px;border-radius:4px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
-.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:22px}
-section{padding-block:clamp(54px,8vw,96px)}
-.lede{font-size:18px;color:var(--body)}
-
-/* ---------- nav ---------- */
-.top{position:sticky;top:0;z-index:50;background:rgba(237,240,236,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:18px;height:66px}
-.mark{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px;text-decoration:none;letter-spacing:-.02em}
-.mark svg{width:30px;height:30px;flex:none;overflow:visible}
-.mark svg rect{transform-box:fill-box;transform-origin:center;animation:shuffle 5.4s ease-in-out infinite}
-.mark svg rect:nth-child(2){animation-delay:.09s}
-.mark svg rect:nth-child(3){animation-delay:.18s}
-.mark svg rect:nth-child(4){animation-delay:.27s}
-@keyframes shuffle{
-  0%,38%   {transform:none}
-  50%      {transform:translate(-5px,-4px) rotate(-24deg)}
-  58%      {transform:translate(4px,5px)   rotate(19deg)}
-  72%      {transform:translate(-3px,4px)  rotate(-11deg)}
-  84%,100% {transform:none}
-}
-@media (prefers-reduced-motion:reduce){.mark svg rect{animation:none}}
-.top nav{margin-inline-start:auto;display:flex;align-items:center;gap:6px}
-.top nav a{text-decoration:none;font-size:14.5px;color:var(--body);padding:8px 11px;border-radius:8px}
-.top nav a:hover{color:var(--ink);background:var(--veil)}
-.top nav a.nav-dal{color:var(--pine);font-weight:500;border:1px solid var(--line);white-space:nowrap}
-.top nav a.nav-dal:hover{background:var(--veil);color:var(--pine)}
-@media(max-width:560px){.top nav a.nav-dal{font-size:13px;padding:6px 9px}}
-.dl-sm{display:none}@media(max-width:700px){.dl-lg{display:none}.dl-sm{display:inline}}
-@media(max-width:480px){.top .wrap{gap:8px;padding-inline:12px}.top nav{gap:4px}.mark{font-size:14px;gap:6px;line-height:1.15}.mark svg{width:24px;height:24px}.langs button{padding:5px 7px;font-size:12px}.top nav a.nav-dal,.top nav .btn.sm{padding:5px 8px;font-size:12.5px}}
-.langs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
-.langs button{border:none;background:none;font:inherit;font-size:13px;font-weight:500;padding:6px 11px;cursor:pointer;color:var(--muted)}
-.langs button[aria-pressed="true"]{background:var(--pine);color:#fff}
-.hide-sm{display:none}
-@media(min-width:880px){.hide-sm{display:flex}}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  padding:13px 22px;border-radius:10px;font-weight:500;font-size:16px;text-decoration:none;
-  background:var(--pine);color:#fff;border:1px solid var(--pine);cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--pine-ink);border-color:var(--pine-ink)}
-.btn.ghost{background:transparent;color:var(--pine-ink);border-color:var(--line)}
-.btn.ghost:hover{background:var(--surface)}
-.btn.sm{padding:9px 15px;font-size:14.5px}
-.btn.wa{background:var(--amber);border-color:var(--amber);color:#fff}
-.btn.wa:hover{background:#A86F27;border-color:#A86F27}
-
-/* ---------- hero ---------- */
-.hero{padding-block:clamp(40px,6vw,76px) clamp(48px,7vw,84px)}
-.hero .wrap{display:grid;gap:clamp(32px,5vw,56px);align-items:center}
-@media(min-width:940px){.hero .wrap{grid-template-columns:1.02fr .98fr}}
-.hero p{margin-top:18px;font-size:18.5px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:28px}
-.btn.try{background:var(--pine);border-color:var(--pine);color:#fff}
-.btn.try:hover{background:var(--pine-ink);border-color:var(--pine-ink);color:#fff}
-.try-note{font-size:13.5px;color:var(--muted);margin-top:10px}
-@media(max-width:700px){.nav-try{display:none}}
-.hero small{display:block;margin-top:16px;color:var(--muted);font-size:14px}
-
-
-/* ---------- school world (3D) ---------- */
-.world{background:linear-gradient(180deg,var(--bg),#E4EBE4);overflow:hidden}
-.world h2+p{max-width:60ch;margin-top:10px}
-.campus{perspective:1600px;margin:30px auto 0;max-width:980px}
-.campus .fl{transform-style:preserve-3d;transform:rotateX(var(--rx,22deg)) rotateY(var(--ry,0deg)) rotateZ(var(--rz,-3deg)) scale(var(--sc,.9));
-  will-change:transform;border-radius:28px;background:#F6F0E4;box-shadow:0 60px 80px -60px rgba(18,67,58,.55)}
-.campus .fl{overflow:hidden}
-.campus img{display:block;width:100%;height:auto;border-radius:28px;animation:drone 24s ease-in-out infinite alternate}
-@keyframes drone{from{transform:scale(1.03) translate(1.5%,0)}to{transform:scale(1.15) translate(-2%,1%)}}
-@keyframes bob{50%{transform:translateY(-10px)}}
-.scns{display:grid;gap:18px;margin-top:34px;grid-template-columns:repeat(3,1fr)}
-@media(max-width:860px){.scns{grid-template-columns:repeat(2,1fr);gap:12px}}
-.scn{margin:0;perspective:900px;display:block;text-decoration:none}
-.scn .in{position:relative;height:100%;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--line);
-  transform:rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform .35s cubic-bezier(.2,.9,.25,1),box-shadow .35s;
-  box-shadow:0 24px 40px -34px rgba(18,67,58,.6)}
-.scn:hover .in{box-shadow:0 34px 50px -30px rgba(18,67,58,.6)}
-.scn img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
-.scn:hover img{transform:scale(1.05)}
-.scn figcaption{padding:12px 14px 14px}
-.scn figcaption b{display:block;font:600 15.5px "Rubik","Tajawal",sans-serif;color:var(--ink)}
-.scn figcaption span{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:2px}
-.cta-card .in{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:8px;padding:22px;
-  background:radial-gradient(circle at 20% 15%,#3E8C7A,#12433A);color:#fff;border:none;min-height:100%}
-.cta-card b{font:600 19px "Rubik","Tajawal",sans-serif}
-.cta-card span{font-size:14.5px;opacity:.85;line-height:1.5}
-@media(max-width:520px){.scn figcaption{padding:9px 10px 11px}.scn figcaption b{font-size:14px}.scn figcaption span{font-size:12.5px}.cta-card b{font-size:16px}}
-
-/* living photos: slow camera moves + small story overlays */
-.ph{position:relative;overflow:hidden;aspect-ratio:4/3}
-.ph img{width:100%;height:100%;object-fit:cover;transform-origin:50% 50%;animation:kb 16s ease-in-out infinite alternate}
-.kb-students img{transform-origin:50% 45%;animation-name:kbIn}
-.kb-teacher img{transform-origin:70% 40%}
-.kb-activities img{animation-name:kbPan;animation-duration:18s}
-.kb-office img{transform-origin:20% 45%;animation-name:kbIn;animation-duration:20s}
-.kb-guidance img{transform-origin:55% 35%}
-@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
-@keyframes kbIn{from{transform:scale(1)}to{transform:scale(1.14)}}
-@keyframes kbPan{from{transform:scale(1.14) translateX(4%)}to{transform:scale(1.14) translateX(-4%)}}
-.scn:hover .ph img{animation-play-state:paused}
-.scr{position:absolute;left:5.5%;top:25%;width:26%;display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:2%;pointer-events:none}
-.scr i{aspect-ratio:1.6;border-radius:4px;background:rgba(255,255,255,.0);animation:tick 4.8s infinite}
-.scr i:nth-child(2){animation-delay:.8s}.scr i:nth-child(3){animation-delay:1.6s}.scr i:nth-child(4){animation-delay:2.4s}.scr i:nth-child(5){animation-delay:3.2s}.scr i:nth-child(6){animation-delay:4s}
-@keyframes tick{0%,100%{background:rgba(255,255,255,0)}8%{background:rgba(192,132,52,.75);box-shadow:0 0 10px rgba(192,132,52,.8)}22%{background:rgba(255,255,255,0)}}
-.bub{position:absolute;display:flex;gap:4px;padding:7px 10px;border-radius:14px;background:#fff;box-shadow:0 6px 14px -6px rgba(0,0,0,.35);opacity:0;animation:talk 6s infinite}
-.bub i{width:6px;height:6px;border-radius:50%;background:var(--pine);animation:dots 1s infinite}
-.bub i:nth-child(2){animation-delay:.15s}.bub i:nth-child(3){animation-delay:.3s}
-.b1{left:44%;top:9%;border-bottom-left-radius:3px}
-.b2{right:8%;top:30%;border-bottom-right-radius:3px;animation-delay:3s}
-.b2 i{background:var(--amber)}
-@keyframes talk{0%,5%{opacity:0;transform:translateY(6px) scale(.9)}10%,42%{opacity:1;transform:none}48%,100%{opacity:0;transform:translateY(-4px)}}
-@keyframes dots{50%{transform:translateY(-3px);opacity:.5}}
-@media(prefers-reduced-motion:reduce){.ph img,.scr i,.bub{animation:none}.bub{opacity:1}}
-
-/* real video loops, loaded only when visible */
-.ph .sv,.campus .sv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s;border-radius:inherit}
-.campus .fl{position:relative}
-.sv.on{opacity:1}
-.ph:has(.sv.on) img,.campus .fl:has(.sv.on) img{animation-play-state:paused}
-@media(prefers-reduced-motion:reduce){.sv{display:none}}
-
-/* ================= the film behind everything ================= */
-.backdrop{position:fixed;inset:0;z-index:-2;background:#07120F;overflow:hidden}
-.backdrop img.bp,.backdrop video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.backdrop video{opacity:0;transition:opacity 1.4s ease}
-.backdrop video.on{opacity:1}
-.backdrop::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(7,18,15,.72),rgba(7,18,15,.80) 40%,rgba(7,18,15,.88));backdrop-filter:blur(2px)}
-:root{
-  --bg:transparent; --surface:rgba(255,255,255,.07); --veil:rgba(255,255,255,.09); --line:rgba(255,255,255,.14);
-  --ink:#EEF6F3; --body:#DCEAE5; --muted:#AFC6BF; --pine-ink:#BFE3D7; --amber-soft:rgba(192,132,52,.18);
-}
-body{background:transparent;color:var(--body)}
-.top{background:rgba(7,18,15,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.chaos{background:rgba(7,18,15,.42);border-block:1px solid var(--line)}
-.trust{background:rgba(18,67,58,.55);color:#DDECE7}
-section,.demo,.hero{position:relative;z-index:1}
-.card,.stage,.plan,.msg,.kpi,.inc,.task,.acts div,.cal i,.solve,.sys article{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.stage{background:rgba(255,255,255,.08);border-color:var(--line);box-shadow:0 30px 60px -40px rgba(0,0,0,.8)}
-.stage .orb{background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.08),rgba(255,255,255,.02));border-radius:14px}
-.stage .bar span{color:var(--ink)}
-.nd{background:rgba(255,255,255,.90);border-color:rgba(255,255,255,.4);color:#16302B;box-shadow:0 10px 22px -14px rgba(0,0,0,.8)}
-.orb.chaos .nd{background:rgba(250,244,232,.9);border-color:rgba(217,199,168,.7);color:#5B5342}
-.orb-lines line{stroke:rgba(191,227,215,.5)}
-.btn.ghost{color:var(--ink);border-color:var(--line);background:rgba(255,255,255,.05)}
-.btn.ghost:hover{background:rgba(255,255,255,.12)}
-.langs{background:rgba(255,255,255,.06)}
-.plan.mid{border-color:var(--amber);box-shadow:0 0 0 1px rgba(192,132,52,.25),0 30px 60px -40px rgba(192,132,52,.5)}
-.tabs button[aria-selected="true"]{background:rgba(255,255,255,.12)}
-details{border-color:var(--line)}
-footer{border-top:1px solid var(--line);background:rgba(7,18,15,.55)}
-.soc a{background:rgba(255,255,255,.07);border-color:var(--line);color:var(--ink)}
-.film{height:clamp(300px,56svh,540px)}
-@media(prefers-reduced-motion:reduce){.backdrop video{display:none}}
-
-/* ================= film bands: the principal's evening ================= */
-.film{position:relative;height:clamp(320px,62svh,620px);overflow:hidden;background:#07120F;isolation:isolate}
-.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}
-.film video.on{opacity:1}
-.film .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.film::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
-  background:linear-gradient(180deg,rgba(7,18,15,.55),rgba(7,18,15,.18) 35%,rgba(7,18,15,.65))}
-.film .over{position:relative;z-index:3;height:100%;display:grid;place-content:center;text-align:center;padding:0 22px;color:#fff}
-.film .over b{display:block;font:600 clamp(21px,3.4vw,38px)/1.25 "Rubik","Tajawal",sans-serif;text-wrap:balance;
-  text-shadow:0 2px 24px rgba(0,0,0,.55)}
-.film .over span{display:block;margin-top:10px;font-size:clamp(14.5px,1.7vw,18px);color:#D8E7E1;text-wrap:balance}
-.film .over .row{margin-top:20px;display:flex;gap:11px;justify-content:center;flex-wrap:wrap}
-.film.key::after{background:linear-gradient(180deg,rgba(7,18,15,.5),rgba(10,26,20,.25) 40%,rgba(7,18,15,.78))}
-.film.key .over b{color:#F3D7AE}
-@media(prefers-reduced-motion:reduce){.film video{display:none}}
-
-/* alive buttons */
-.btn,.scn,.snd{will-change:transform}
-.btn{position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.2,.9,.25,1),background .25s,box-shadow .25s,border-color .25s}
-.btn::after{content:"";position:absolute;inset:0;background:radial-gradient(120px circle at var(--bx,50%) var(--by2,50%),rgba(255,255,255,.22),transparent 60%);
-  opacity:0;transition:opacity .3s;pointer-events:none}
-.btn:hover::after{opacity:1}
+:root{color-scheme:dark;--bg:#06100d;--bg2:#0b1a16;--ink:#eef6f3;--mute:#c6dad3;--dim:#9db5ae;--g:#2E6B5E;--g2:#3fae94;--gold:#e0a24a;--gold2:#C08434;--line:#ffffff17;--glass:#ffffff0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,Rubik,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Rubik,Tajawal,sans-serif;line-height:1.15;margin:0 0 .45em}
+h1{font-size:clamp(34px,5.4vw,62px);font-weight:800}h2{font-size:clamp(28px,3.8vw,44px);font-weight:800}h3{font-size:19px;font-weight:700}
+[dir=ltr] h1,[dir=ltr] h2{letter-spacing:-.02em}
+p{margin:0 0 .8em}a{color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:#06100dcc;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Rubik;text-decoration:none;white-space:nowrap}
+.logo svg{width:30px;height:30px;flex:none}
+.logo rect{animation:pulse 4s ease-in-out infinite}.logo rect:nth-child(2){animation-delay:.6s}.logo rect:nth-child(3){animation-delay:1.2s}
+@keyframes pulse{50%{opacity:.55}}
+.links{display:flex;gap:20px;font-size:15px;color:var(--dim);margin-inline-start:auto}
+.links a{text-decoration:none;transition:color .2s;white-space:nowrap}.links a:hover{color:var(--ink)}
+.langs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.langs button{border:0;background:none;color:var(--dim);font:500 13px Tajawal;padding:7px 11px;cursor:pointer;min-height:36px}
+.langs button[aria-pressed=true]{background:var(--g);color:#fff}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:12px;font:700 16px Tajawal;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;white-space:nowrap}
 .btn:hover{transform:translateY(-2px)}
-.btn:active{transform:translateY(0) scale(.99)}
-
-/* reveal from depth */
-.rv{opacity:0;transform:perspective(900px) translateY(46px) rotateX(16deg);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.9,.25,1)}
-.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.campus img{animation:none}}
-
-/* ---------- assembly ---------- */
-.stage{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 18px 14px;
-  box-shadow:0 30px 60px -50px rgba(18,67,58,.5)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.orb{position:relative;width:100%;aspect-ratio:1/.86;touch-action:pan-y;user-select:none;-webkit-user-select:none;
-  background:radial-gradient(circle at 50% 50%,#F4F7F3 0,#fff 62%);border-radius:14px;overflow:hidden;cursor:grab}
-.orb-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.orb-lines line{stroke:#BFD3CB;stroke-width:1.4;transition:opacity .6s}
-.orb-lines line.on{stroke:var(--amber);stroke-width:2;stroke-dasharray:5 6;animation:flow 1s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-22}}
-.orb.chaos .orb-lines{opacity:0}
-.orb-lines{transition:opacity .8s}
-.core{position:absolute;left:50%;top:50%;z-index:6;width:23%;aspect-ratio:1;border-radius:50%;
-  transform:translate(-50%,-50%);display:grid;place-content:center;justify-items:center;gap:4px;
-  background:radial-gradient(circle at 35% 30%,#3E8C7A,#12433A);color:#fff;
-  box-shadow:0 0 0 8px rgba(46,107,94,.08),0 18px 40px -18px rgba(18,67,58,.7);transition:transform .9s cubic-bezier(.2,.9,.25,1),opacity .6s}
-.core svg{width:34%;height:auto}
-.core b{font:600 clamp(8px,1.3vw,11px) "Rubik",sans-serif;letter-spacing:.01em;white-space:nowrap}
-.core::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1.5px solid rgba(46,107,94,.35);animation:ring 2.6s ease-out infinite}
-@keyframes ring{from{transform:scale(.92);opacity:1}to{transform:scale(1.35);opacity:0}}
-.orb.chaos .core{transform:translate(-50%,-50%) scale(.55);opacity:.35}
-.orb.chaos .core::after{animation:none}
-.nd{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;padding:5px 11px 5px 5px;
-  background:#fff;border:1px solid var(--line);border-radius:999px;white-space:nowrap;
-  font:500 clamp(11px,1.5vw,13px) "Rubik","Tajawal",sans-serif;color:var(--ink);
-  box-shadow:0 6px 16px -10px rgba(18,67,58,.45);will-change:transform;cursor:pointer;transition:border-color .3s,box-shadow .3s,background .3s}
-[dir=rtl] .nd{padding:5px 5px 5px 11px}
-.nd i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--pine);flex:none}
-.nd i svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.orb.chaos .nd{background:#FBF7F0;border-style:dashed;border-color:#D9C7A8;color:var(--muted)}
-.orb.chaos .nd i{background:#C9B79A}
-.nd.hot{border-color:var(--amber);box-shadow:0 0 0 3px var(--amber-soft),0 8px 20px -10px rgba(192,132,52,.7)}
-.nd.hot i{background:var(--amber)}
-.dot{position:absolute;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;z-index:12;
-  background:var(--amber);box-shadow:0 0 0 4px rgba(192,132,52,.25);opacity:0;transition:opacity .4s;pointer-events:none}
-.orb.live .dot{opacity:1}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;min-height:38px}
-.bar span{font-size:14.5px;color:var(--ink);font-weight:500;line-height:1.45}
-.bar .hint{display:block;font-size:12px;color:var(--muted);margin-top:2px}
-.bar>span{flex:1}
-@media(max-width:520px){.nd{gap:5px;padding:3px 8px 3px 3px}[dir=rtl] .nd{padding:3px 3px 3px 8px}.nd i{width:21px;height:21px}.nd i svg{width:12px;height:12px}}
-.stage .bar{display:flex;align-items:center;gap:12px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-.stage .bar span{font-size:14px;color:var(--muted);flex:1}
-
-
-/* ---------- live demo ---------- */
-.demo .wrap{display:grid;gap:clamp(28px,4vw,52px);align-items:center}
-@media(min-width:940px){.demo .wrap{grid-template-columns:.95fr 1.05fr}}
-.tabs{display:flex;flex-direction:column;gap:8px;margin-top:26px}
-.tabs button{display:block;text-align:start;font:inherit;cursor:pointer;background:none;
-  border:1px solid transparent;border-inline-start:3px solid var(--line);
-  padding:13px 16px;border-radius:0 10px 10px 0;color:var(--muted);transition:.2s}
-[dir="rtl"] .tabs button{border-radius:10px 0 0 10px}
-.tabs button b{display:block;color:var(--ink);font-weight:500;font-size:16px;
-  font-family:"Rubik","Tajawal",sans-serif}
-.tabs button span{font-size:14.5px}
-.tabs button[aria-selected="true"]{background:var(--surface);border-inline-start-color:var(--amber)}
-.tabs button:hover{background:var(--surface)}
-.solve{margin-top:22px;padding:15px 17px;background:var(--surface);
-  border:1px solid var(--line);border-left:0;border-right:0;border-radius:0}
-.solve b{color:var(--pine-ink);font-weight:500}
-
-.phone{justify-self:center;width:min(330px,88vw);aspect-ratio:9/17.4;
-  background:#132C28;border-radius:34px;padding:11px;
-  box-shadow:0 40px 70px -48px rgba(18,67,58,.75)}
-.screen{width:100%;height:100%;background:var(--bg);border-radius:25px;overflow:hidden;
-  display:flex;flex-direction:column;font-size:11.5px;position:relative}
-.scr-top{background:var(--pine-ink);color:#fff;padding:13px 14px 11px;display:flex;align-items:center;gap:9px;flex:none}
-.scr-top .av{width:24px;height:24px;border-radius:7px;background:var(--amber);flex:none}
-.scr-top b{font-size:12px;font-weight:500;display:block}
-.scr-top i{font-style:normal;font-size:9.5px;color:#9CBBB2;display:block}
-.pane{display:none;flex:1;padding:13px;overflow:hidden}
-.pane.on{display:block}
-
-/* pane A — calendar clash */
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:9px}
-.cal i{aspect-ratio:1;border-radius:5px;background:var(--surface);display:grid;place-items:center;
-  font-style:normal;color:var(--muted);font-size:9px;border:1px solid var(--line)}
-.cal i.ex{background:#E7EDF4;border-color:#CBD9E6;color:#5B7E9E}
-.chip{position:absolute;background:var(--amber);color:#fff;font-size:9.5px;padding:4px 8px;
-  border-radius:6px;box-shadow:0 6px 14px -8px rgba(0,0,0,.5);white-space:nowrap}
-.warn{margin-top:11px;background:#FBEAE6;border:1px solid #F0C9BF;color:#9C4527;
-  border-radius:8px;padding:8px 10px;font-size:10px;opacity:0}
-.fixed{margin-top:8px;background:#E4EFE9;border:1px solid #BEDACB;color:#1F6B4C;
-  border-radius:8px;padding:8px 10px;font-size:10px;opacity:0}
-.run .chip{animation:chipMove 9s ease-in-out infinite}
-.run .warn{animation:fadeStep 9s ease-in-out infinite}
-.run .fixed{animation:fadeStep2 9s ease-in-out infinite}
-@keyframes chipMove{
-  0%,8%   {transform:translate(0,-26px) scale(.9);opacity:0}
-  16%,42% {transform:translate(0,0) scale(1);opacity:1}
-  52%,100%{transform:translate(-34%,42px) scale(1);opacity:1}
-}
-@keyframes fadeStep{0%,18%{opacity:0}26%,46%{opacity:1}54%,100%{opacity:0}}
-@keyframes fadeStep2{0%,54%{opacity:0}62%,94%{opacity:1}100%{opacity:0}}
-
-/* pane B — case moving through departments */
-.msg{background:var(--surface);border:1px solid var(--line);border-radius:10px 10px 10px 3px;
-  padding:9px 11px;font-size:10.5px;color:var(--body);max-width:85%}
-.card{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:11px;opacity:0}
-.card b{font-size:11.5px;color:var(--ink);display:block}
-.card small{color:var(--muted);font-size:9.5px}
-.flow{display:flex;gap:5px;margin-top:9px}
-.flow span{flex:1;text-align:center;font-size:8.5px;padding:5px 2px;border-radius:5px;
-  background:var(--veil);color:var(--muted)}
-.run .card{animation:popIn 9s ease-in-out infinite}
-.run .flow span:nth-child(1){animation:lit 9s ease-in-out infinite .0s}
-.run .flow span:nth-child(2){animation:lit 9s ease-in-out infinite 1.6s}
-.run .flow span:nth-child(3){animation:lit 9s ease-in-out infinite 3.2s}
-.run .flow span:nth-child(4){animation:litEnd 9s ease-in-out infinite 4.8s}
-@keyframes popIn{0%,10%{opacity:0;transform:translateY(8px)}20%,100%{opacity:1;transform:none}}
-@keyframes lit{0%,22%{background:var(--veil);color:var(--muted)}
-  30%,58%{background:var(--pine);color:#fff}66%,100%{background:#DCE8E3;color:var(--pine-ink)}}
-@keyframes litEnd{0%,22%{background:var(--veil);color:var(--muted)}
-  30%,100%{background:#1F6B4C;color:#fff}}
-
-/* pane C — report builds itself */
-.kpis{display:grid;grid-template-columns:1fr 1fr;gap:7px}
-.kpi{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:9px 10px}
-.kpi b{display:block;font-family:"Rubik",sans-serif;font-size:18px;color:var(--pine-ink);line-height:1.1}
-.kpi span{font-size:9px;color:var(--muted)}
-.bars{display:flex;align-items:flex-end;gap:6px;height:62px;margin-top:11px;
-  background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:9px}
-.bars i{flex:1;background:var(--pine-2);border-radius:3px 3px 0 0;height:20%}
-.ready{margin-top:9px;background:var(--pine-ink);color:#fff;border-radius:8px;
-  padding:8px 10px;font-size:10px;opacity:0;display:flex;justify-content:space-between}
-.run .bars i:nth-child(1){animation:grow 9s ease-in-out infinite .1s}
-.run .bars i:nth-child(2){animation:grow 9s ease-in-out infinite .25s}
-.run .bars i:nth-child(3){animation:grow 9s ease-in-out infinite .4s}
-.run .bars i:nth-child(4){animation:grow 9s ease-in-out infinite .55s}
-.run .bars i:nth-child(5){animation:grow 9s ease-in-out infinite .7s}
-.run .ready{animation:fadeStep2 9s ease-in-out infinite}
-.run .kpi b{animation:softIn 9s ease-in-out infinite}
-@keyframes grow{0%,6%{height:8%}34%,100%{height:var(--h,60%)}}
-@keyframes softIn{0%,8%{opacity:.15}22%,100%{opacity:1}}
-
-
-/* pane D — discipline + behaviour handbook */
-.inc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 11px;
-  display:flex;gap:9px;align-items:flex-start;opacity:0}
-.inc .lv{flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;
-  color:#fff;font-family:"Rubik",sans-serif;font-size:12px;position:relative}
-.inc .lv span{position:absolute;inset:0;display:grid;place-items:center;border-radius:7px;opacity:0}
-.inc .lv .l1{background:#2E6B5E}.inc .lv .l2{background:#C9A227}.inc .lv .l3{background:#C0603A}
-.inc b{font-size:11px;color:var(--ink);display:block}
-.inc small{font-size:9.5px;color:var(--muted)}
-.rule{margin-top:9px;background:#F4F1E7;border:1px solid #E3DBC4;border-radius:9px;
-  padding:9px 10px;font-size:10px;color:#6F5A21;opacity:0}
-.acts{display:grid;gap:5px;margin-top:9px}
-.acts div{background:var(--surface);border:1px solid var(--line);border-radius:7px;
-  padding:6px 9px;font-size:9.5px;color:var(--muted);display:flex;justify-content:space-between;opacity:0}
-.acts div i{font-style:normal;color:#1F6B4C;font-weight:700}
-.run .inc{animation:popIn 11s ease-in-out infinite}
-.run .inc .lv .l1{animation:lvFade 11s ease-in-out infinite}
-.run .inc .lv .l2{animation:lvFade 11s ease-in-out infinite 1.7s}
-.run .inc .lv .l3{animation:lvHold 11s ease-in-out infinite 3.4s}
-.run .rule{animation:popIn 11s ease-in-out infinite 1.1s}
-.run .acts div:nth-child(1){animation:tick 11s ease-in-out infinite 3.9s}
-.run .acts div:nth-child(2){animation:tick 11s ease-in-out infinite 4.9s}
-.run .acts div:nth-child(3){animation:tick 11s ease-in-out infinite 5.9s}
-@keyframes lvFade{0%,4%{opacity:0}8%,14%{opacity:1}18%,100%{opacity:0}}
-@keyframes lvHold{0%,2%{opacity:0}6%,100%{opacity:1}}
-@keyframes tick{0%,2%{opacity:0;transform:translateX(6px)}10%,100%{opacity:1;transform:none}}
-
-/* pane E — task follow-up */
-.prog{height:6px;border-radius:4px;background:var(--veil);overflow:hidden;margin:9px 0 11px}
-.prog i{display:block;height:100%;background:var(--pine-2);width:12%;border-radius:4px}
-.task{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:8px 10px;
-  margin-bottom:6px;display:flex;align-items:center;gap:8px;font-size:10px}
-.task .who{flex:none;width:20px;height:20px;border-radius:50%;background:var(--veil);
-  display:grid;place-items:center;font-size:8.5px;color:var(--pine-ink)}
-.task .tx{flex:1;color:var(--ink)}
-.task .tx small{display:block;color:var(--muted);font-size:8.5px}
-.task .st{position:relative;width:44px;height:17px;flex:none}
-.task .st span{position:absolute;inset:0;border-radius:5px;display:grid;place-items:center;font-size:8.5px}
-.task .st .late{background:#FBEAE6;color:#9C4527}
-.task .st .done{background:#E4EFE9;color:#1F6B4C;opacity:0}
-.task.fresh{opacity:0}
-.run .prog i{animation:fill 11s ease-in-out infinite}
-.run .task:nth-child(2) .st .done{animation:swap 11s ease-in-out infinite 2.2s}
-.run .task:nth-child(2) .st .late{animation:swapOut 11s ease-in-out infinite 2.2s}
-.run .task:nth-child(4) .st .done{animation:swap 11s ease-in-out infinite 4.4s}
-.run .task:nth-child(4) .st .late{animation:swapOut 11s ease-in-out infinite 4.4s}
-.run .task.fresh{animation:slideIn 11s ease-in-out infinite 6.4s}
-@keyframes fill{0%,8%{width:12%}40%{width:46%}70%,100%{width:78%}}
-@keyframes swap{0%,4%{opacity:0}12%,100%{opacity:1}}
-@keyframes swapOut{0%,4%{opacity:1}12%,100%{opacity:0}}
-@keyframes slideIn{0%,2%{opacity:0;transform:translateY(-10px)}10%,100%{opacity:1;transform:none}}
-
-/* ---------- chaos strip ---------- */
-.chaos{background:var(--surface);border-block:1px solid var(--line)}
-.chaos ul{list-style:none;display:grid;gap:0;margin-top:26px}
-@media(min-width:760px){.chaos ul{grid-template-columns:repeat(2,1fr);column-gap:44px}}
-.chaos li{display:flex;gap:14px;padding:17px 0;border-bottom:1px solid var(--line)}
-.chaos li i{flex:none;width:9px;height:9px;border-radius:2px;background:var(--amber);margin-top:11px;transform:rotate(12deg)}
-.chaos li b{display:block;color:var(--ink);font-weight:500;font-family:"Rubik","Tajawal",sans-serif}
-.chaos li p{font-size:15px;color:var(--muted);margin-top:2px}
-
-/* ---------- systems ---------- */
-.sys{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--line)}
-@media(min-width:820px){.sys{grid-template-columns:1fr 1fr;column-gap:48px}}
-.sys article{padding:24px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:flex-start}
-.sys .ic{flex:none;width:42px;height:42px;border-radius:11px;background:var(--amber-soft);
-  display:grid;place-items:center;color:var(--pine-ink)}
-.sys .ic svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.sys p{font-size:15.5px}
-.sys .tag{display:inline-block;margin-top:9px;font-size:12.5px;color:var(--pine);
-  background:#E4EDE9;padding:3px 9px;border-radius:999px}
-
-/* ---------- steps ---------- */
-.steps{counter-reset:s;display:grid;gap:22px;margin-top:34px}
-@media(min-width:780px){.steps{grid-template-columns:repeat(3,1fr);gap:30px}}
-.steps li{list-style:none;counter-increment:s;position:relative;padding-top:46px}
-.steps li::before{content:counter(s);position:absolute;top:0;inset-inline-start:0;
-  width:34px;height:34px;border-radius:50%;background:var(--pine);color:#fff;
-  display:grid;place-items:center;font-family:"Rubik",sans-serif;font-size:15px;font-weight:500}
-.steps p{font-size:15.5px;color:var(--muted)}
-
-/* ---------- trust ---------- */
-.trust{background:var(--pine-ink);color:#CFE0DA}
-.trust h2{color:#fff}
-.trust .grid{display:grid;gap:26px;margin-top:32px}
-@media(min-width:800px){.trust .grid{grid-template-columns:repeat(4,1fr)}}
-.trust h3{color:#fff;font-size:16.5px;margin-bottom:5px}
-.trust p{font-size:14.5px;color:#A9C4BC;max-width:34ch}
-.trust .rule{width:26px;height:2px;background:var(--amber);margin-bottom:14px}
-
-
-/* ---------- who / faq ---------- */
-.who-box{display:grid;gap:26px;align-items:start}
-@media(min-width:880px){.who-box{grid-template-columns:.85fr 1.15fr}}
-.who-box .yrs{background:var(--surface);border:1px solid var(--line);border-radius:16px;
-  padding:26px 24px;text-align:center}
-.who-box .yrs b{display:block;font-family:"Rubik",sans-serif;font-size:56px;line-height:1;
-  color:var(--pine-ink);font-weight:600}
-.who-box .yrs span{display:block;margin-top:8px;font-size:15px;color:var(--muted)}
-.who-box .yrs hr{border:none;border-top:1px solid var(--line);margin:18px 0}
-.who-box .yrs em{font-style:normal;font-size:14px;color:var(--body)}
-.who-box p+p{margin-top:14px}
-
-.faq{margin-top:30px;border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:18px 0;display:flex;gap:14px;align-items:flex-start;
-  color:var(--ink);font-family:"Rubik","Tajawal",sans-serif;font-weight:500;font-size:17px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";margin-inline-start:auto;color:var(--amber);font-size:22px;
-  line-height:1;transition:transform .25s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq p{padding:0 0 20px;font-size:15.5px;color:var(--body);max-width:70ch}
-
-/* ---------- pricing ---------- */
-.plans{display:grid;gap:18px;margin-top:34px}
-@media(min-width:860px){.plans{grid-template-columns:repeat(3,1fr)}}
-.plan{background:var(--surface);border:1px solid var(--line);border-radius:var(--rad);padding:26px 22px;display:flex;flex-direction:column}
-.plan.mid{border-color:var(--pine);box-shadow:0 24px 46px -40px rgba(18,67,58,.6)}
-.plan .price{font-family:"Rubik","Tajawal",sans-serif;font-size:19px;color:var(--pine-ink);font-weight:600;letter-spacing:.04em;margin:12px 0 4px}
-.plan .price span{color:var(--line)}
-.plan .per{font-size:13.5px;color:var(--muted)}
-.plan ul{list-style:none;margin:18px 0 22px;display:grid;gap:9px}
-.plan li{font-size:15px;display:flex;gap:9px;align-items:flex-start}
-.plan li svg{width:17px;height:17px;flex:none;margin-top:4px;stroke:var(--pine-2);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.plan .btn{margin-top:auto}
-.note{margin-top:18px;font-size:14.5px;color:var(--muted)}
-
-/* ---------- contact ---------- */
-.contact .box{background:var(--surface);border:1px solid var(--line);border-radius:20px;
-  padding:clamp(28px,4vw,44px);display:grid;gap:26px;align-items:center}
-@media(min-width:840px){.contact .box{grid-template-columns:1.1fr .9fr}}
-.ways{display:grid;gap:11px}
-.way{display:flex;align-items:center;gap:13px;padding:14px 16px;border:1px solid var(--line);
-  border-radius:12px;text-decoration:none;background:var(--bg)}
-.way:hover{border-color:var(--pine-2)}
-.way svg{width:22px;height:22px;flex:none}
-.way b{display:block;color:var(--ink);font-weight:500;font-size:15px}
-.way span{font-size:14px;color:var(--muted);direction:ltr;unicode-bidi:embed}
-
-footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.soc{display:inline-flex;gap:10px}
-.soc a{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--pine);transition:.2s}
-.soc a:hover{background:var(--pine);color:#fff;border-color:var(--pine);transform:translateY(-2px)}
-.soc svg{width:18px;height:18px;fill:currentColor}
-
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-
-/* ===== final pass: contrast that is easy on the eye over the film ===== */
-.trust{background:rgba(10,32,27,.72);color:#DCEBE6;border-block:1px solid rgba(255,255,255,.10)}
-.trust h2,.trust h3{color:#FFFFFF}
-.trust p{color:#B9D2CB}
-.trust .rule{background:rgba(240,192,126,.75)}
-.chaos{background:rgba(9,24,20,.55)}
-.chaos li b{color:#EAF4F0}
-.chaos li p,.hero small,.try-note{color:#A9C2BB}
-h1,h2,h3{color:#F2F8F6}
-body{color:#C9DCD5}
-.muted,.sys article p,.plan li,.faq p,details p{color:#A9C2BB}
-.sys article{background:rgba(255,255,255,.05);border-radius:14px;padding-inline:16px;border:1px solid rgba(255,255,255,.09)}
-.sys{border-top:0;gap:12px}
-.sys article+article{border-top:0}
-.plan{background:rgba(255,255,255,.06)}
-.plan .price{color:#F3D7AE}
-.lvl,.tag{background:rgba(192,132,52,.18);color:#F0C07E}
-details{background:rgba(255,255,255,.05);border-radius:12px;padding-inline:14px}
-summary{color:#EAF4F0}
-footer{background:rgba(7,18,15,.72);color:#A9C2BB}
-.top{background:rgba(7,18,15,.75)}
-/* the film reads better a touch darker and softer */
-.backdrop::after{background:linear-gradient(180deg,rgba(7,18,15,.78),rgba(7,18,15,.84) 40%,rgba(7,18,15,.90));backdrop-filter:blur(3px)}
-
-/* hero: the real system on a phone */
-.tourph{justify-self:center;margin:0;width:min(290px,70vw);position:relative}
-.tourph .tsc{position:relative;aspect-ratio:400/716;border-radius:34px;overflow:hidden;background:#0B1F1A;
-  border:9px solid #0A1411;outline:1px solid rgba(255,255,255,.14);
-  box-shadow:0 50px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.4),0 0 80px -20px rgba(143,212,191,.25)}
-.tourph .tsc img,.tourph .tsc video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.tourph .tsc video{opacity:0;transition:opacity .6s}
-.tourph .tsc video.on{opacity:1}
-.tourph figcaption{margin-top:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;color:var(--muted)}
-.tourph figcaption i{width:8px;height:8px;border-radius:50%;background:#E0A458;box-shadow:0 0 0 0 rgba(224,164,88,.6);animation:tping 2s infinite}
-@keyframes tping{70%{box-shadow:0 0 0 9px rgba(224,164,88,0)}100%{box-shadow:0 0 0 0 rgba(224,164,88,0)}}
-@media(min-width:940px){.tourph{width:300px}}
-@media(prefers-reduced-motion:reduce){.tourph figcaption i{animation:none}}
-
-.chap{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px}
-.chap button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;position:relative;overflow:hidden;
-  padding:9px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.04);transition:background .3s,border-color .3s}
-.chap b{position:relative;z-index:1;font-weight:500;font-size:14px;color:var(--muted);transition:color .3s}
-.chap s{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:rgba(143,212,191,.14);text-decoration:none}
-.chap button[aria-current="true"]{border-color:rgba(224,164,88,.55);background:rgba(224,164,88,.08)}
-.chap button[aria-current="true"] b{color:#fff}
-.chap button:hover b,.chap button:focus-visible b{color:#fff}
-@media(max-width:939px){
-  .chap{grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-inline:-4px}
-  .chap::-webkit-scrollbar{display:none}
-  .chap b{font-size:13px;white-space:nowrap}
-}
-@media(min-width:940px){.tourph{display:grid;grid-template-columns:300px 1fr;column-gap:22px;width:auto;align-items:center}
-  .tourph figcaption{grid-column:1;grid-row:2}.tourph .chap{grid-column:2;grid-row:1;margin:0}}
-
-/* ---------- v2: contrast, rhythm, proof, quote form ---------- */
-:root{--muted:#C6DAD3}
-.trust p{color:#C9DDD6}
-.chaos li p,.plan .per,.note,.try-note,.hero small{color:#C6DAD3}
-h1{font-size:clamp(28px,4.1vw,44px)}
-.ba{display:grid;gap:12px;margin-top:28px}
-.ba .row{display:grid;gap:10px;grid-template-columns:1fr;align-items:stretch}
-@media(min-width:760px){.ba .row{grid-template-columns:1fr 1fr}}
-.ba .b,.ba .a{padding:16px 18px;border-radius:12px;border:1px solid var(--line);font-size:15.5px;line-height:1.6}
-.ba .b{background:rgba(255,255,255,.04);color:#BCD0C9}
-.ba .a{background:rgba(62,140,122,.22);border-color:rgba(62,140,122,.6);color:#fff}
-.ba small{display:block;font:500 12px "Rubik",sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;opacity:.8}
-.ba .a small{color:#F3D7AE;opacity:1}
-.priv{margin-top:22px;padding:18px 20px;border-radius:14px;border:1px solid rgba(192,132,52,.55);background:rgba(192,132,52,.10);color:#fff;font-size:15.5px}
-.priv b{color:#F3D7AE;font-family:"Rubik","Tajawal",sans-serif}
-.quote{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3.6vw,38px)}
-.quote h3{font-size:clamp(19px,2.4vw,24px);color:var(--ink);margin-bottom:4px}
-.quote .qs{color:var(--muted);font-size:15px;margin-bottom:18px}
-.qgrid{display:grid;gap:14px}
-@media(min-width:760px){.qgrid{grid-template-columns:1fr 1fr 1fr}}
-.quote label{display:block;font-size:14px;color:var(--ink);font-weight:500;margin-bottom:5px}
-.quote input[type=text],.quote input[type=number]{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--ink)}
-.quote input::placeholder{color:#93AEA6}
-.chk{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chk label{display:inline-flex;align-items:center;gap:7px;margin:0;padding:9px 13px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:400;font-size:14.5px;background:rgba(255,255,255,.05)}
-.chk input{accent-color:#3E8C7A;width:16px;height:16px}
-.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.qnote{margin-top:12px;font-size:13px;color:var(--muted)}
-.plan .price{font-size:21px;letter-spacing:0}
-.pfree{margin-top:22px;padding:12px 16px;border-radius:12px;background:rgba(192,132,52,.14);border:1px solid rgba(192,132,52,.5);color:#fff;font-size:15px}
-footer .wrap a.pv{color:inherit;opacity:.85;font-size:14px}
+.p{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1205;box-shadow:0 10px 30px #e0a24a40}
+.p:hover{box-shadow:0 14px 40px #e0a24a70}
+.s{background:var(--glass);color:var(--ink);border:1px solid #ffffff26}
+.sm{min-height:40px;padding:0 16px;font-size:14.5px}
+.hero{position:relative;overflow:hidden;min-height:calc(100vh - 66px);display:grid;align-items:center}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:drift 16s ease-in-out infinite alternate;pointer-events:none}
+.g1{width:520px;height:520px;background:#2E6B5E;top:-120px;right:-100px}
+.g2{width:420px;height:420px;background:#C08434;bottom:-160px;left:10%;opacity:.3;animation-duration:20s}
+@keyframes drift{to{transform:translate(-80px,60px) scale(1.15)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;padding-block:56px 72px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:14px;color:var(--mute);margin-bottom:18px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--g2);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 #3fae94}70%{box-shadow:0 0 0 10px #3fae9400}}
+.rot{display:inline-block;background:linear-gradient(90deg,var(--gold),#ffd28a,var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .35s,transform .35s}
+.rot.out{opacity:0;transform:translateY(12px)}
+.sub{color:var(--mute);font-size:19px;max-width:32em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
+.small{font-size:14px;color:var(--dim)}
+.stage{position:relative;perspective:1400px}
+.screen{position:relative;background:#0e1f1a;border:1px solid #ffffff1f;border-radius:18px;overflow:hidden;box-shadow:0 40px 90px #000a;transform:rotateY(-8deg) rotateX(6deg);transition:transform .6s;animation:float 7s ease-in-out infinite}
+[dir=ltr] .screen{transform:rotateY(8deg) rotateX(6deg)}
+.stage:hover .screen{transform:none}
+@keyframes float{50%{translate:0 -10px}}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.bar b{font-family:Rubik;margin-inline-start:6px}.dot{width:10px;height:10px;border-radius:50%;background:#ffffff26}
+.live{margin-inline-start:auto;font-size:12px;color:var(--g2);display:flex;align-items:center;gap:6px}.live i{width:7px;height:7px;border-radius:50%;background:var(--g2);animation:pulse 1.2s infinite}
+.app{display:grid;grid-template-columns:150px minmax(0,1fr);min-height:330px}
+.side{border-inline-end:1px solid var(--line);padding:10px;display:grid;align-content:start;gap:4px}
+.side div{padding:8px 10px;border-radius:9px;font-size:14px;color:var(--dim);opacity:0;animation:in .4s forwards}
+.side div:first-child{background:#3fae9420;color:#bfeee2;font-weight:700}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.main{padding:14px;display:grid;gap:12px;align-content:start}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kpi{background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi small{display:block;color:var(--dim);font-size:12.5px}.kpi strong{font:800 26px Rubik;color:#fff}
+.chart{display:flex;align-items:flex-end;gap:6px;height:70px;padding:8px 12px;background:var(--glass);border:1px solid var(--line);border-radius:12px}
+.chart span{flex:1;border-radius:5px 5px 2px 2px;background:linear-gradient(to top,var(--g),var(--g2));height:0;transition:height .9s cubic-bezier(.2,.8,.2,1)}
+.chart span:last-child{background:linear-gradient(to top,var(--gold2),var(--gold))}
+.rows{background:var(--glass);border:1px solid var(--line);border-radius:12px;padding:4px 12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;opacity:0;animation:in .45s forwards}.row:last-child{border:0}
+.tag{font-size:12px;padding:3px 9px;border-radius:999px;background:#e0a24a22;color:#f2c47e;white-space:nowrap}
+.toast{position:absolute;inset-inline-start:-26px;bottom:34px;display:flex;gap:10px;align-items:center;padding:12px 16px;border-radius:14px;background:#13302a;border:1px solid #3fae9455;box-shadow:0 18px 40px #0009;font-size:14px;max-width:280px;opacity:0;transform:translateY(16px) scale(.96);transition:.45s;pointer-events:none}
+.toast.on{opacity:1;transform:none}
+.toast b{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1b1205;font:800 16px Rubik}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;justify-content:center}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--dim);font:500 15px Tajawal;cursor:pointer;position:relative;overflow:hidden}
+.chip[aria-pressed=true]{color:#fff;border-color:#3fae9466;background:#3fae941f}
+.chip[aria-pressed=true]::after{content:"";position:absolute;inset-inline-start:0;bottom:0;height:2px;background:var(--gold);animation:prog 4.5s linear forwards}
+@keyframes prog{from{width:0}to{width:100%}}
+.sample{font-size:12.5px;color:#7f9a93;margin-top:10px;text-align:center}
+.marquee{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0;direction:ltr}
+.track{display:flex;gap:44px;width:max-content;animation:scroll 34s linear infinite}
+.track span{font:700 20px Rubik;color:#ffffff66;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.track span::after{content:"✦";color:var(--gold2);font-size:14px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{position:relative;padding:96px 0}
+.alt{background:var(--bg2)}
+.kicker{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:8px}
+.lead{color:var(--mute);max-width:40em;font-size:18.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;margin-top:36px}
+.card{position:relative;background:linear-gradient(180deg,#ffffff0d,#ffffff05);border:1px solid var(--line);border-radius:18px;padding:26px;overflow:hidden;transition:transform .3s,border-color .3s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--x,50%) var(--y,0%),#3fae9426,transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:#3fae9455}.card:hover::before{opacity:1}
+.card ul{margin:0;padding-inline-start:1.1em;color:var(--mute)}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#3fae9433,#2E6B5E22);border:1px solid #3fae9444;margin-bottom:16px}
+.ico svg{width:24px;height:24px;stroke:#bfeee2;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.state{position:absolute;top:22px;inset-inline-end:22px;font-size:12.5px;padding:3px 11px;border-radius:999px;background:#3fae9422;color:#8fe0cb}
+.state.soon{background:#e0a24a1f;color:#f2c47e}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.bento .card:first-child{grid-column:span 2;grid-row:span 2;display:grid;align-content:end;min-height:300px;background:radial-gradient(circle at 80% 20%,#2E6B5E66,transparent 60%),linear-gradient(180deg,#ffffff0d,#ffffff05)}
+.bento .card:first-child h3{font-size:30px}
+.orbit{position:absolute;top:28px;inset-inline-start:28px;width:150px;height:150px;border:1px dashed #3fae9455;border-radius:50%;animation:spin 18s linear infinite}
+.orbit i{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold);top:-7px;left:calc(50% - 7px);box-shadow:0 0 18px var(--gold)}
+.orbit::after{content:"";position:absolute;inset:40px;border-radius:50%;background:linear-gradient(135deg,var(--g2),var(--g));box-shadow:0 0 40px #3fae9466}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ba{display:grid;gap:14px;margin-top:36px}
+.ba>div{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);align-items:center;gap:10px}
+.ba span{padding:16px 20px;border-radius:14px;font-size:16.5px}
+.ba span:first-child{background:#ffffff08;border:1px solid var(--line);color:var(--dim);text-decoration:line-through #ff8a7a88}
+.ba span:last-child{background:linear-gradient(135deg,#2E6B5E,#1f4f45);border:1px solid #3fae9455}
+.ba em{font-style:normal;text-align:center;color:var(--gold);font-size:22px}
+[dir=ltr] .ba em{transform:scaleX(-1)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;position:relative}
+.steps::before{content:"";position:absolute;top:26px;inset-inline:16%;height:2px;background:linear-gradient(90deg,var(--gold),var(--g2));transform:scaleX(0);transition:transform 1.4s .3s}
+.steps.vis::before{transform:scaleX(1)}
+.steps>div{position:relative;text-align:center}
+.steps b{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 16px;border-radius:50%;background:var(--bg2);border:2px solid var(--gold);color:var(--gold);font:800 20px Rubik}
+.steps p{color:var(--mute)}
+.price strong{font:800 30px Rubik;display:block;margin:8px 0;background:linear-gradient(90deg,#fff,#bfeee2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price.hot{border-color:#e0a24a66;background:linear-gradient(180deg,#e0a24a14,#ffffff05)}
+.price a{color:var(--gold);font-size:15px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.direct{display:grid;gap:10px;margin-top:20px}
+.direct a{display:flex;flex-direction:column;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--glass);text-decoration:none}
+.direct a span{color:var(--dim);font-size:14px}.direct a b{direction:ltr;text-align:start}
+form{display:grid;gap:12px;padding:28px;border-radius:20px;background:linear-gradient(180deg,#ffffff0d,#ffffff05);border:1px solid var(--line)}
+label{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+input,select{font:16px Tajawal;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid #ffffff22;background:#06100d;color:var(--ink)}
+input:focus,select:focus{border-color:var(--g2)}
+.fbtn{display:flex;gap:10px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--dim);margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{border-top:1px solid var(--line);color:var(--dim);padding:30px 0;font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+footer nav{all:unset;display:flex;gap:16px;margin-inline-start:auto;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.vis{opacity:1;transform:none}
+@media(max-width:1000px){.links{display:none}}
+@media(max-width:900px){.hero .wrap,.contact{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.screen,[dir=ltr] .screen{transform:none}.toast{inset-inline-start:8px}.bento{grid-template-columns:minmax(0,1fr)}.bento .card:first-child{grid-column:auto;grid-row:auto}.steps{grid-template-columns:minmax(0,1fr)}.steps::before{display:none}.ba>div{grid-template-columns:minmax(0,1fr)}.ba em{transform:rotate(-90deg)!important}}
+@media(max-width:560px){.app{grid-template-columns:minmax(0,1fr)}.side{display:flex;flex-wrap:wrap;border:0;border-bottom:1px solid var(--line)}nav .wrap{gap:8px}.logo{font-size:15px}.logo svg{width:24px;height:24px}.langs button{padding:6px 8px}.hide-sm{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.side div,.row{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="backdrop" aria-hidden="true">
-  <img class="bp" src="/assets/film/shot1.webp" alt="">
-</div>
+<nav><div class="wrap">
+ <a class="logo" href="#top" id="top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="13" height="13" rx="3" fill="#3fae94"/><rect x="17" y="2" width="13" height="13" rx="3" fill="#2E6B5E"/><rect x="2" y="17" width="13" height="13" rx="3" fill="#2E6B5E"/><rect x="17.8" y="17.8" width="13" height="13" rx="3" fill="#e0a24a" transform="rotate(-9 24.3 24.3)"/></svg>Manage Smarter</a>
+ <div class="links"><a href="#sectors" data-i="n1"></a><a href="#core" data-i="n2"></a><a href="#how" data-i="n3"></a><a href="#pricing" data-i="n4"></a><a href="/services/" data-i="n5"></a></div>
+ <div class="langs" role="group" aria-label="Language"><button data-l="ar">ع</button><button data-l="tr">TR</button><button data-l="en">EN</button></div>
+ <a class="btn s sm hide-sm" href="https://app.managesmarter.app/" target="_blank" rel="noopener" data-i="login"></a>
+</div></nav>
 
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="#top">
-      <svg viewBox="0 0 32 32" aria-hidden="true">
-        <rect x="2" y="2" width="13" height="13" rx="3" fill="#2E6B5E"/>
-        <rect x="17" y="2" width="13" height="13" rx="3" fill="#3E8C7A"/>
-        <rect x="2" y="17" width="13" height="13" rx="3" fill="#3E8C7A"/>
-        <rect x="17.8" y="17.8" width="13" height="13" rx="3" fill="#C08434" transform="rotate(-9 24.3 24.3)"/>
-      </svg>
-      Manage Smarter
-    </a>
-    <nav>
-      <a href="#tour" class="hide-sm" data-i="nav_demo"></a>
-      <a href="#systems" class="hide-sm" data-i="nav_sys"></a>
-      <a href="#how" class="hide-sm" data-i="nav_how"></a>
-      <a href="#who" class="hide-sm" data-i="nav_who"></a>
-      <a href="#pricing" class="hide-sm" data-i="nav_price"></a>
-      <div class="langs" role="group" aria-label="Language">
-        <button data-l="ar" aria-pressed="true">ع</button>
-        <button data-l="tr" aria-pressed="false">TR</button>
-        <button data-l="en" aria-pressed="false">EN</button>
-      </div>
-      <a href="/services/" class="nav-dal"><span class="dl-lg" data-i="nav_dal"></span><span class="dl-sm" data-i="nav_dal_s"></span></a>
-      <a class="btn sm try nav-try" href="https://app.managesmarter.app/?demo=1" target="_blank" rel="noopener" data-i="nav_try"></a>
-      <a class="btn sm ghost" href="https://app.managesmarter.app" data-i="nav_login"></a>
-    </nav>
+<header class="hero">
+ <canvas id="net" aria-hidden="true"></canvas>
+ <div class="glow g1"></div><div class="glow g2"></div>
+ <div class="wrap">
+  <div class="rv">
+   <div class="pill"><i></i><span data-i="pill"></span></div>
+   <h1><span class="rot" id="rot"></span> <span data-i="h1a"></span><br><span data-i="h1b"></span></h1>
+   <p class="sub" data-i="sub"></p>
+   <div class="cta"><a class="btn p" href="https://app.managesmarter.app/?demo=1" target="_blank" rel="noopener" data-i="try"></a><a class="btn s" href="#contact" data-i="talk"></a></div>
+   <div class="small" data-i="langsline"></div>
   </div>
+  <div class="rv">
+   <div class="stage">
+    <div class="screen"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><b id="orgname"></b><span class="live"><i></i><span data-i="live"></span></span></div>
+     <div class="app"><div class="side" id="side"></div><div class="main" id="main"></div></div></div>
+    <div class="toast" id="toast" aria-hidden="true"><b>+</b><span id="toastT"></span></div>
+   </div>
+   <div class="chips" role="group" id="chips"></div>
+   <div class="sample" data-i="sample"></div>
+  </div>
+ </div>
 </header>
 
-<main id="top">
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
 
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1 data-i="h1"></h1>
-      <p class="lede" data-i="hsub"></p>
-      <div class="cta">
-        <a class="btn try" href="https://app.managesmarter.app/?demo=1" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          <span data-i="cta_try"></span>
-        </a>
-        <a class="btn wa" href="https://wa.me/905432295764" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.7-4.2-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.2.3 0 .5.2.3.7 1.2 1.6 2 1.1.9 1.9 1.2 2.2 1.4.2.1.4.1.5-.1l.8-1c.2-.2.3-.2.5-.1l2 1c.2.1.4.2.4.3.1.2.1.6 0 1z"/></svg>
-          <span data-i="cta_wa"></span>
-        </a>
-      </div>
-      <p class="try-note" data-i="try_note"></p>
-      <small data-i="hnote"></small>
-    </div>
+<section id="sectors"><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k1"></div><h2 data-i="s1h"></h2><p class="lead" data-i="s1p"></p></div>
+ <div class="grid" id="sectorCards"></div>
+</div></section>
 
-    <figure class="tourph" id="tour">
-      <div class="tsc">
-        <img src="/assets/film/app-tour-v2.webp" alt="" width="400" height="716" decoding="async">
-        <video id="tourv" muted playsinline loop preload="none" aria-hidden="true"></video>
-      </div>
-      <figcaption><i></i><span data-i="phone_cap"></span></figcaption>
-      <ol class="chap" id="chap" aria-label="chapters">
-        <li><button type="button" data-t="0"><b data-i="ch_t1"></b><s></s></button></li>
-        <li><button type="button" data-t="2"><b data-i="ch_t2"></b><s></s></button></li>
-        <li><button type="button" data-t="4.5"><b data-i="ch_t3"></b><s></s></button></li>
-        <li><button type="button" data-t="7.05"><b data-i="ch_t4"></b><s></s></button></li>
-        <li><button type="button" data-t="9.5"><b data-i="ch_t5"></b><s></s></button></li>
-        <li><button type="button" data-t="11.9"><b data-i="ch_t6"></b><s></s></button></li>
-      </ol>
-    </figure>
-    </div>
+<section id="core" class="alt"><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k2"></div><h2 data-i="s2h"></h2><p class="lead" data-i="s2p"></p></div>
+ <div class="bento" id="bento"></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k3"></div><h2 data-i="s3h"></h2></div>
+ <div class="ba" id="ba"></div>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k4"></div><h2 data-i="s4h"></h2><p class="lead" data-i="s4p"></p></div>
+ <div class="steps" id="steps">
+  <div class="rv"><b>1</b><h3 data-i="st1h"></h3><p data-i="st1p"></p></div>
+  <div class="rv"><b>2</b><h3 data-i="st2h"></h3><p data-i="st2p"></p></div>
+  <div class="rv"><b>3</b><h3 data-i="st3h"></h3><p data-i="st3p"></p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k5"></div><h2 data-i="s5h"></h2></div>
+ <div class="grid" id="trust"></div>
+</div></section>
+
+<section id="pricing" class="alt"><div class="wrap">
+ <div class="rv"><div class="kicker" data-i="k6"></div><h2 data-i="s6h"></h2><p class="lead" data-i="s6p"></p></div>
+ <div class="grid">
+  <div class="card price rv"><h3 data-i="pr1h"></h3><strong data-i="pr1v"></strong><p class="small" data-i="pr1p"></p><a href="https://app.managesmarter.app/pricing/" target="_blank" rel="noopener" data-i="pr1a"></a></div>
+  <div class="card price hot rv"><h3 data-i="pr2h"></h3><strong data-i="pr2v"></strong><p class="small" data-i="pr2p"></p></div>
+  <div class="card price rv"><h3 data-i="pr3h"></h3><strong data-i="pr3v"></strong><p class="small" data-i="pr3p"></p></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+ <div class="rv"><div class="kicker" data-i="k7"></div><h2 data-i="s7h"></h2><p class="lead" data-i="s7p"></p>
+  <div class="direct">
+   <a href="https://wa.me/905432295764" target="_blank" rel="noopener"><span data-i="wa"></span><b>+90 543 229 5764</b></a>
+   <a href="mailto:info@managesmarter.app"><span data-i="mail"></span><b>info@managesmarter.app</b></a>
   </div>
-</section>
+ </div>
+ <form id="f" class="rv">
+  <label><span data-i="fo"></span><input id="qOrg" autocomplete="organization"></label>
+  <label><span data-i="ft"></span><select id="qType"></select></label>
+  <label><span data-i="fs"></span><input id="qSize" inputmode="numeric"></label>
+  <label><span data-i="fw"></span><input id="qName" autocomplete="name"></label>
+  <div class="fbtn"><button class="btn p" type="submit" data-i="fwa"></button><button class="btn s" type="button" id="qMail" data-i="fmail"></button></div>
+  <p class="note" data-i="fnote"></p>
+ </form>
+</div></section>
 
-<section id="systems">
-  <div class="wrap">
-    <h2 data-i="sy_h"></h2>
-    <p data-i="sy_sub"></p>
-    <div class="sys">
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
-        <div><h3 data-i="s1h"></h3><p data-i="s1p"></p><span class="tag" data-i="s1t"></span></div>
-      </article>
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <div><h3 data-i="s2h"></h3><p data-i="s2p"></p></div>
-      </article>
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.9-.9L3 20.5l1.5-4.6A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"/></svg></div>
-        <div><h3 data-i="s3h"></h3><p data-i="s3p"></p></div>
-      </article>
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></div>
-        <div><h3 data-i="s4h"></h3><p data-i="s4p"></p></div>
-      </article>
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
-        <div><h3 data-i="s5h"></h3><p data-i="s5p"></p></div>
-      </article>
-      <article>
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="M8 15v-4M12 15V7M16 15v-6"/></svg></div>
-        <div><h3 data-i="s6h"></h3><p data-i="s6p"></p></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-
-
-<section id="ba">
-  <div class="wrap">
-    <h2 data-i="ba_h"></h2>
-    <div class="ba">
-      <div class="row"><div class="b"><small data-i="ba_b"></small><span data-i="ba1b"></span></div><div class="a"><small data-i="ba_a"></small><span data-i="ba1a"></span></div></div>
-      <div class="row"><div class="b"><small data-i="ba_b"></small><span data-i="ba2b"></span></div><div class="a"><small data-i="ba_a"></small><span data-i="ba2a"></span></div></div>
-      <div class="row"><div class="b"><small data-i="ba_b"></small><span data-i="ba3b"></span></div><div class="a"><small data-i="ba_a"></small><span data-i="ba3a"></span></div></div>
-      <div class="row"><div class="b"><small data-i="ba_b"></small><span data-i="ba4b"></span></div><div class="a"><small data-i="ba_a"></small><span data-i="ba4a"></span></div></div>
-      <div class="row"><div class="b"><small data-i="ba_b"></small><span data-i="ba5b"></span></div><div class="a"><small data-i="ba_a"></small><span data-i="ba5a"></span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="how" class="chaos">
-  <div class="wrap">
-    <h2 data-i="hw_h"></h2>
-    <p data-i="hw_sub"></p>
-    <ol class="steps">
-      <li><h3 data-i="w1h"></h3><p data-i="w1p"></p></li>
-      <li><h3 data-i="w2h"></h3><p data-i="w2p"></p></li>
-      <li><h3 data-i="w3h"></h3><p data-i="w3p"></p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="trust">
-  <div class="wrap">
-    <h2 data-i="tr_h"></h2>
-    <div class="grid">
-      <div><div class="rule"></div><h3 data-i="t1h"></h3><p data-i="t1p"></p></div>
-      <div><div class="rule"></div><h3 data-i="t2h"></h3><p data-i="t2p"></p></div>
-      <div><div class="rule"></div><h3 data-i="t3h"></h3><p data-i="t3p"></p></div>
-      <div><div class="rule"></div><h3 data-i="t4h"></h3><p data-i="t4p"></p></div>
-    </div>
-  </div>
-</section>
-
-
-<section id="who">
-  <div class="wrap">
-    <h2 data-i="wh_h"></h2>
-    <div class="who-box" style="margin-top:26px">
-      <div class="yrs">
-        <b>10</b>
-        <span data-i="wh_yrs"></span>
-        <hr>
-        <em data-i="wh_where"></em>
-      </div>
-      <div>
-        <p data-i="wh_p1"></p>
-        <p data-i="wh_p2"></p>
-        <p data-i="wh_p3"></p>
-      </div>
-    </div>
-    <div class="priv"><b data-i="priv_h"></b> <span data-i="priv_p"></span></div>
-  </div>
-</section>
-
-<section id="faq" class="chaos">
-  <div class="wrap">
-    <h2 data-i="fq_h"></h2>
-    <div class="faq">
-      <details><summary data-i="q1"></summary><p data-i="a1"></p></details>
-      <details><summary data-i="q2"></summary><p data-i="a2"></p></details>
-      <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
-      <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
-      <details><summary data-i="q5"></summary><p data-i="a5"></p></details>
-    </div>
-  </div>
-</section>
-
-
-<section class="film key" id="film3" data-shots="5,6">
-  <img class="poster" src="/assets/film/shot5.webp" alt="" loading="lazy" decoding="async">
-  <div class="over"><b data-i="film_k"></b><span data-i="film_s"></span><div class="row"><a class="btn try" href="https://app.managesmarter.app/?demo=1" target="_blank" rel="noopener" data-i="cta_try"></a><a class="btn wa" href="https://wa.me/905432295764" target="_blank" rel="noopener" data-i="cta_wa"></a></div></div>
-</section>
-
-<section id="pricing">
-  <div class="wrap">
-    <h2 data-i="pr_h"></h2>
-    <p data-i="pr_sub"></p>
-    <div class="plans">
-      <div class="plan">
-        <h3 data-i="p1h"></h3>
-        <div class="price" data-i="pr_q1"></div>
-        <div class="per" data-i="p1per"></div>
-        <ul>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p1a"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p1b"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p1c"></span></li>
-        </ul>
-        <a class="btn ghost" href="#contact" data-i="pr_cta"></a>
-      </div>
-      <div class="plan mid">
-        <h3 data-i="p2h"></h3>
-        <div class="price" data-i="pr_q2"></div>
-        <div class="per" data-i="p2per"></div>
-        <ul>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p2a"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p2b"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p2c"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p2d"></span></li>
-        </ul>
-        <a class="btn" href="#contact" data-i="pr_cta"></a>
-      </div>
-      <div class="plan">
-        <h3 data-i="p3h"></h3>
-        <div class="price" data-i="pr_q3"></div>
-        <div class="per" data-i="p3per"></div>
-        <ul>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p3a"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p3b"></span></li>
-          <li><svg viewBox="0 0 24 24"><path d="M4 12.5 9 17.5 20 7"/></svg><span data-i="p3c"></span></li>
-        </ul>
-        <a class="btn ghost" href="#contact" data-i="pr_cta"></a>
-      </div>
-    </div>
-    <div class="pfree" data-i="pr_free"></div>
-    <p class="note" data-i="pr_note"></p>
-    <p style="margin-top:14px"><a class="btn ghost" href="https://app.managesmarter.app/pricing/" target="_blank" rel="noopener" data-i="pr_full"></a></p>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <div class="box">
-      <div>
-        <h2 data-i="co_h"></h2>
-        <p data-i="co_sub"></p>
-      </div>
-      <div class="ways">
-        <a class="way" href="https://wa.me/905432295764" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="#C08434" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.3-.9-2.8-1.2-4.5-4-4.7-4.2-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.1.1-.2.3 0 .5.2.3.7 1.2 1.6 2 1.1.9 1.9 1.2 2.2 1.4.2.1.4.1.5-.1l.8-1c.2-.2.3-.2.5-.1l2 1c.2.1.4.2.4.3.1.2.1.6 0 1z"/></svg>
-          <div><b data-i="co_wa"></b><span>+90 543 229 5764</span></div>
-        </a>
-        <a class="way" href="mailto:info@managesmarter.app">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#2E6B5E" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
-          <div><b data-i="co_mail"></b><span>info@managesmarter.app</span></div>
-        </a>
-      </div>
-    </div>
-  <div class="quote" id="quote">
-      <h3 data-i="qf_h"></h3>
-      <p class="qs" data-i="qf_s"></p>
-      <div class="qgrid">
-        <div><label for="qSchool" data-i="qf_school"></label><input id="qSchool" type="text" autocomplete="organization" data-ph="qf_school_ph"></div>
-        <div><label for="qStud" data-i="qf_stud"></label><input id="qStud" type="number" inputmode="numeric" min="1" data-ph="qf_stud_ph"></div>
-        <div><label for="qName" data-i="qf_name"></label><input id="qName" type="text" autocomplete="name" data-ph="qf_name_ph"></div>
-      </div>
-      <label style="margin-top:16px" data-i="qf_sys"></label>
-      <div class="chk" id="qSys">
-        <label><input type="checkbox" value="1"><span data-i="s1h0"></span></label>
-        <label><input type="checkbox" value="2"><span data-i="s2h0"></span></label>
-        <label><input type="checkbox" value="3"><span data-i="s3h0"></span></label>
-        <label><input type="checkbox" value="4"><span data-i="s4h0"></span></label>
-        <label><input type="checkbox" value="5"><span data-i="s5h0"></span></label>
-        <label><input type="checkbox" value="6"><span data-i="s6h0"></span></label>
-      </div>
-      <div class="qact">
-        <button type="button" class="btn wa" id="qWa" data-i="qf_wa"></button>
-        <button type="button" class="btn ghost" id="qMail" data-i="qf_mail"></button>
-        <button type="button" class="btn ghost" id="qCall" data-i="qf_call"></button>
-      </div>
-      <p class="qnote" data-i="qf_note"></p>
-    </div>
-    </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© <span id="yr"></span> Manage Smarter</span>
-    <span data-i="ft"></span>
-    <a class="pv" href="/privacy/" data-i="pv"></a>
-    <span class="soc">
-      <a href="https://www.linkedin.com/company/145197827" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.03-3.07-1.9-3.07-1.9 0-2.2 1.46-2.2 2.97V21h-4z"/></svg></a>
-      <a href="https://www.instagram.com/managesmarter1" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.25.06-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.45 2.21 8.85 2.2 12 2.2zm0 1.8c-3.14 0-3.5.01-4.74.07-.9.04-1.38.19-1.7.31-.43.17-.73.37-1.05.69-.32.32-.52.62-.69 1.05-.12.32-.27.8-.31 1.7C3.45 8.86 3.44 9.22 3.44 12s.01 3.14.07 4.38c.4.9.19 1.38.31 1.7.17.43.37.73.69 1.05.32.32.62.52 1.05.69.32.12.8.27 1.7.31 1.24.06 1.6.07 4.74.07s3.5-.01 4.74-.07c.9-.04 1.38-.19 1.7-.31.43-.17.73-.37 1.05-.69.32-.32.52-.62.69-1.05.12-.32.27-.8.31-1.7.06-1.24.07-1.6.07-4.38s-.01-3.14-.07-4.38c-.04-.9-.19-1.38-.31-1.7a2.83 2.83 0 0 0-.69-1.05 2.83 2.83 0 0 0-1.05-.69c-.32-.12-.8-.27-1.7-.31C15.5 4.01 15.14 4 12 4zm0 3.03a4.97 4.97 0 1 1 0 9.94 4.97 4.97 0 0 1 0-9.94zm0 1.8a3.17 3.17 0 1 0 0 6.34 3.17 3.17 0 0 0 0-6.34zm5.2-3.1a1.16 1.16 0 1 1 0 2.32 1.16 1.16 0 0 1 0-2.32z"/></svg></a>
-    </span>
-  </div>
-</footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Manage Smarter · <span data-i="foot"></span></span>
+ <nav aria-label="Footer"><a href="/services/" data-i="n5"></a><a href="/privacy/" data-i="priv"></a><a href="https://www.linkedin.com/company/145197827" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/managesmarter1" target="_blank" rel="noopener">Instagram</a></nav>
+</div></footer>
 
 <script>
-const L=["ar","en","tr"];let LI=0;
+{
+const L=["ar","en","tr"];
+let LI=0;try{const s=localStorage.getItem("ms_lang");if(L.includes(s))LI=L.indexOf(s)}catch(e){}
 const D={
-dm_h:["ثلاث مشكلات تحصل كل أسبوع — وكيف ينتهي كل منها",
-      "Three problems that happen every week, and how each one ends",
-      "Her hafta yaşanan üç sorun ve her birinin nasıl bittiği"],
-dm_sub:["اضغط على أي واحدة لترى ما يحدث على شاشة الموظف.",
-        "Select any one to watch what happens on a staff member's screen.",
-        "Personelin ekranında ne olduğunu görmek için birini seçin."],
-dm_a:["نشاط يقع في أسبوع امتحانات","An activity lands on an exam week","Etkinlik sınav haftasına denk geliyor"],
-dm_ap:["التقويم يمنع التعارض قبل أن يُعتمد.","The calendar catches the clash before approval.","Takvim, çakışmayı onaydan önce yakalar."],
-dm_b:["ملاحظة ولي أمر تضيع بين الأقسام","A parent's concern lost between departments","Veli konusu birimler arasında kayboluyor"],
-dm_bp:["الحالة تُحال وتُتابع حتى تُغلق.","The case is referred and followed until it closes.","Vaka yönlendirilir ve kapanana dek izlenir."],
-dm_c:["تقرير الفصل يُجمع في ليلة","A term report assembled overnight","Dönem raporu bir gecede toplanıyor"],
-dm_cp:["الأرقام محسوبة أصلًا من السجل.","The figures are already calculated from the log.","Rakamlar kayıttan zaten hesaplanmıştır."],
-dm_res:["كل ما تراه هنا يحدث داخل النظام نفسه — لا خطوة يدوية بينها.",
-        "Everything here happens inside the system itself, with no manual step in between.",
-        "Buradaki her şey sistemin içinde olur; arada elle yapılan bir adım yoktur."],
-dm_school:["اسم مدرستك","Your school","Okulunuzun adı"],
-dm_year:["٢٠٢٦ — ٢٠٢٧","2026 — 2027","2026 — 2027"],
-dm_a_t:["مارس · الأسبوع الأزرق أسبوع تقييم",
-        "March · the blue days are assessment week","Mart · mavi günler değerlendirme haftası"],
-dm_a_chip:["رحلة الصف السادس","Grade 6 trip","6. sınıf gezisi"],
-dm_a_warn:["يتعارض مع أسبوع التقييم","Clashes with assessment week","Değerlendirme haftasıyla çakışıyor"],
-dm_a_ok:["نُقلت إلى ١٢ مارس — لا تعارض","Moved to 12 March — no clash","12 Mart'a alındı — çakışma yok"],
-dm_b_msg:["«الباص يتأخر عن موعده كل يوم هذا الأسبوع.»",
-          "\u201cThe bus has been late every day this week.\u201d",
-          "\u201cServis bu hafta her gün geç kaldı.\u201d"],
-dm_b_cardt:["حالة C-0184 · النقل","Case C-0184 · Transport","Vaka C-0184 · Ulaşım"],
-dm_b_cards:["سجّلها: مشرفة المرحلة · الأولوية: عالية",
-            "Logged by: stage supervisor · Priority: high",
-            "Kaydeden: kademe sorumlusu · Öncelik: yüksek"],
-dm_f1:["سُجّلت","Logged","Kaydedildi"],
-dm_f2:["أُحيلت","Referred","Yönlendirildi"],
-dm_f3:["قيد المعالجة","In progress","İşlemde"],
-dm_f4:["أُغلقت","Closed","Kapatıldı"],
-dm_b_ok:["رُدّ على ولي الأمر خلال ٣ أيام","Parent answered within 3 days","Veliye 3 gün içinde dönüldü"],
-dm_c_k1:["نسبة حل الطلبات","Requests resolved","Çözülen talep"],
-dm_c_k2:["متوسط الرضا","Average satisfaction","Ortalama memnuniyet"],
-dm_c_k3:["طلاب يحتاجون متابعة","Students needing follow-up","Takip gereken öğrenci"],
-dm_c_k4:["متوسط أيام الإغلاق","Average days to close","Ortalama kapanış günü"],
-dm_c_ready:["تقرير الربع جاهز للطباعة","Quarterly report ready to print","Çeyrek raporu yazdırmaya hazır"],
-nav_demo:["الشاشات","In action","Ekranlar"],
-dm_d:["مخالفة تتكرر بلا سجل يربطها","A repeated incident with no record linking it","Kaydı bağlanmayan tekrarlı olay"],
-dm_dp:["السجل يعرف أنها الثالثة، ويحدد المستوى ودليل السلوك.",
-       "The log knows it is the third, sets the level and cites the handbook.",
-       "Kayıt bunun üçüncü olduğunu bilir, düzeyi belirler ve yönetmeliğe atıf yapar."],
-dm_e:["قرارات اجتماع لا يتابعها أحد","Meeting decisions nobody follows up","Kimsenin takip etmediği toplantı kararları"],
-dm_ep:["كل مهمة باسم صاحبها وموعدها وحالتها.",
-       "Every task carries an owner, a due date and a status.",
-       "Her görevin sahibi, tarihi ve durumu vardır."],
-dm_d_t:["الطالب نفسه · الفصل الدراسي الأول","Same student · first term","Aynı öğrenci · birinci dönem"],
-dm_d_inc:["تأخر متكرر عن الحصة الأولى","Repeated lateness to first period","İlk derse tekrarlı geç kalma"],
-dm_d_sub:["المرة الثالثة خلال ٣ أسابيع","Third time in three weeks","Üç haftada üçüncü kez"],
-dm_d_rule:["دليل السلوك · البند ٤ — التأخر المتكرر ينتقل للمستوى الثالث بعد ثلاث مرات.",
-           "Behaviour handbook · rule 4 — repeated lateness moves to level three after three occurrences.",
-           "Davranış yönetmeliği · madde 4 — tekrarlı gecikme üç kezden sonra üçüncü düzeye geçer."],
-dm_d_a1:["أُبلغ المرشد الطلابي","Student counsellor informed","Rehber öğretmen bilgilendirildi"],
-dm_d_a2:["أُشعر ولي الأمر","Parent notified","Veli bilgilendirildi"],
-dm_d_a3:["متابعة بعد أسبوع","Follow-up in one week","Bir hafta sonra takip"],
-dm_e_t:["مهام اجتماع الأنشطة · هذا الأسبوع","Activities meeting tasks · this week","Etkinlik toplantısı görevleri · bu hafta"],
-dm_e_t1:["تجهيز قائمة الفصول المشاركة","Prepare the list of participating classes","Katılan sınıf listesini hazırla"],
-dm_e_d1:["مستحقة أمس","Was due yesterday","Dün teslim edilecekti"],
-dm_e_t2:["حجز القاعة الكبرى","Book the main hall","Büyük salonu ayırt"],
-dm_e_d2:["أُنجزت","Completed","Tamamlandı"],
-dm_e_t3:["اعتماد الميزانية من المالية","Budget approval from finance","Mali işlerden bütçe onayı"],
-dm_e_d3:["مستحقة اليوم","Due today","Bugün teslim"],
-dm_e_t4:["إرسال الخطاب لأولياء الأمور","Send the letter to parents","Velilere mektubu gönder"],
-dm_e_d4:["أُسندت الآن","Assigned just now","Az önce atandı"],
-dm_e_late:["متأخرة","Overdue","Gecikti"],
-dm_e_done:["تم","Done","Bitti"],
-dm_e_new:["جديدة","New","Yeni"],
-wh_h:["من بنى هذه الأنظمة","Who built these systems","Bu sistemleri kimler kurdu"],
-wh_yrs:["سنوات في تنسيق الأنشطة المدرسية","years coordinating school activities","yıl okul etkinlik koordinasyonu"],
-wh_where:["في مدارس دولية بإسطنبول","in international schools in Istanbul","İstanbul'daki uluslararası okullarda"],
-wh_p1:["لدينا خبرة عشر سنوات في تنسيق الأنشطة المدرسية — التخطيط السنوي، الفعاليات والرحلات، التنسيق بين الأقسام، والتعامل اليومي مع أولياء الأمور.",
-       "We bring ten years of coordinating school activities — annual planning, events and trips, coordination between departments, and daily contact with parents.",
-       "Okul etkinlik koordinasyonunda on yıllık deneyimimiz var: yıllık planlama, etkinlik ve geziler, birimler arası koordinasyon ve velilerle günlük temas."],
-wh_p2:["هذه الأنظمة لم تُصمَّم في مكتب برمجة ثم تُعرض على المدارس. بُنيت داخل المدرسة، لحل مشكلات كنا نقع فيها بأنفسنا كل أسبوع، واستُخدمت قبل أن تُباع.",
-       "These systems were not designed in a software office and then offered to schools. They were built inside a school, to solve problems we ran into ourselves every week, and were used before they were sold.",
-       "Bu sistemler bir yazılım ofisinde tasarlanıp okullara sunulmadı. Bir okulun içinde, her hafta kendi karşılaştığımız sorunları çözmek için kuruldu ve satılmadan önce kullanıldı."],
-wh_p3:["لذلك ستجد في كل شاشة تفصيلة لا يعرفها إلا من عاش يوم عمل في مدرسة: لماذا يجب ألا يقع النشاط في أسبوع تقييم، ولماذا لا بد أن يُعرف من سجّل كل ملاحظة، ولماذا الحذف لا يمحو شيئًا.",
-       "That is why every screen carries a detail only someone who has worked a school day would know: why an activity must not fall on an assessment week, why the source of every note has to be visible, and why deleting erases nothing.",
-       "Bu yüzden her ekranda yalnızca okulda bir iş günü geçirenin bileceği bir ayrıntı vardır: etkinliğin neden değerlendirme haftasına denk gelmemesi gerektiği, her notun kaynağının neden görünmesi gerektiği ve silmenin neden hiçbir şeyi yok etmediği."],
-
-fq_h:["أسئلة تُسأل قبل القرار","Questions asked before deciding","Karardan önce sorulan sorular"],
-q1:["إذا أوقفنا الاشتراك، ماذا يحدث لبياناتنا؟","If we stop the subscription, what happens to our data?","Aboneliği durdurursak verilerimize ne olur?"],
-a1:["تُسلَّم لكم كاملة بصيغة Excel وJSON خلال أيام، ثم تُحذف من الخوادم عند طلبكم. البيانات مدرسية وليست ملكًا لنا، ولا نحتجزها لإجباركم على التجديد.",
-    "You receive all of it in Excel and JSON within days, then it is deleted from the servers at your request. The data belongs to the school, not to us, and we do not hold it back to force a renewal.",
-    "Tamamı birkaç gün içinde Excel ve JSON olarak size teslim edilir, talebiniz üzerine sunuculardan silinir. Veriler okula aittir; yenilemeye zorlamak için tutulmaz."],
-q2:["موظفونا ليسوا على دراية بالتكنولوجيا. هل سيستخدمونه فعلًا؟","Our staff are not technical. Will they actually use it?","Personelimiz teknoloji bilmiyor. Gerçekten kullanır mı?"],
-a2:["الشاشة الواحدة تحتاج دقيقتين للشرح: زر واحد للإضافة، وقائمة للبحث. لا تنصيب على الأجهزة، ولا برنامج يُفتح — رابط وكلمة مرور. ومن يرفض التعلم عادةً يرفض لأن النظام معقّد، لا لأنه غير قادر.",
-    "One screen takes two minutes to explain: one button to add, one list to search. Nothing to install and no program to open — a link and a password. People who refuse to learn usually refuse because the system is complicated, not because they cannot.",
-    "Tek ekranı anlatmak iki dakika sürer: eklemek için bir düğme, aramak için bir liste. Kurulum yok, açılacak program yok — bir bağlantı ve bir şifre. Öğrenmeyi reddedenler genelde yapamadıkları için değil, sistem karmaşık olduğu için reddeder."],
-q3:["هل نحتاج إنترنت طوال الوقت؟","Do we need internet all the time?","Sürekli internet gerekiyor mu?"],
-a3:["نعم، لأن البيانات مركزية ويراها الجميع لحظيًا — وهذا هو سبب وجود النظام أصلًا. الاتصال المطلوب عادي تمامًا، ويعمل على بيانات الهاتف. وإن كانت شبكة مدرستكم ضعيفة، قولوا لنا قبل البدء.",
-    "Yes, because the data is central and everyone sees it live — which is the point of the system. The connection needed is ordinary and works on mobile data. If your school network is weak, tell us before we start.",
-    "Evet, çünkü veriler merkezîdir ve herkes anlık görür — sistemin amacı da budur. Gereken bağlantı sıradandır, mobil veriyle de çalışır. Okul ağınız zayıfsa başlamadan önce söyleyin."],
-q4:["نحتاج تعديلات خاصة بمدرستنا. هل هذا ممكن؟","We need changes specific to our school. Is that possible?","Okulumuza özel değişiklikler gerekiyor. Mümkün mü?"],
-a4:["الأسماء والصفوف والتصنيفات ومستويات اللائحة تُضبط لكم عند التجهيز، وهذه ليست تعديلات برمجية. أما إضافة شاشة أو نظام جديد فله وقت وتكلفة نتفق عليهما مسبقًا — ولن نقول نعم لكل طلب في المكالمة الأولى.",
-    "Names, grades, categories and policy levels are configured for you at setup, and none of that is custom development. Adding a new screen or system has a timeline and a cost agreed in advance — and we will not say yes to every request on the first call.",
-    "Adlar, sınıflar, kategoriler ve yönetmelik düzeyleri kurulumda size göre ayarlanır; bunlar yazılım geliştirme değildir. Yeni bir ekran veya sistem eklemek ise önceden anlaşılan bir süre ve maliyet gerektirir — ilk görüşmede her isteğe evet demeyiz."],
-q5:["عندنا ملفات Excel من سنوات. هل نبدأ من الصفر؟","We have years of Excel files. Do we start from zero?","Yıllara yayılan Excel dosyalarımız var. Sıfırdan mı başlıyoruz?"],
-a5:["لا. تُنقل ملفاتكم الحالية إلى النظام عند التجهيز، ويبقى التصدير إلى Excel متاحًا في أي وقت. الملف القديم يظل يعمل بجانب النظام حتى تطمئنوا، ثم تتركونه وحدكم.",
-    "No. Your existing files are moved across at setup, and export back to Excel stays available at any time. The old file keeps working alongside the system until you are comfortable, then you drop it yourselves.",
-    "Hayır. Mevcut dosyalarınız kurulumda aktarılır; Excel'e dışa aktarma her zaman açıktır. Eski dosya, siz rahat edene kadar sistemin yanında çalışmaya devam eder; sonra kendiniz bırakırsınız."],
-nav_who:["من نحن","About us","Hakkımızda"],
-nav_sys:["الأنظمة","Systems","Sistemler"],
-nav_how:["كيف يبدأ","How it starts","Nasıl başlar"],
-nav_price:["الأسعار","Pricing","Fiyatlar"],
-nav_login:["دخول","Sign in","Giriş"],
-nav_dal:["خدماتنا الإضافية وشركاؤنا","More services & partners","Ek hizmetler ve ortaklar"],
-nav_dal_s:["خدماتنا","Services","Hizmetler"],
-
-h1:["مدرستك تعمل في عشرة أماكن.\nاجمعها في مكان واحد.",
-    "Your school runs in ten places.\nBring it into one.",
-    "Okulunuz on ayrı yerde işliyor.\nHepsini tek yerde toplayın."],
-hsub:["الأنشطة في ملف، الانضباط في دفتر، ملاحظات أولياء الأمور في واتساب، والمهام في اجتماع. Manage Smarter يجمعها في منصة واحدة يفتحها كل موظف من تليفونه، وكل قسم يرى ما يخصه فقط.",
-      "Activities in a spreadsheet, discipline in a notebook, parent feedback in WhatsApp, tasks in a meeting. Manage Smarter brings them into one platform every staff member opens from their phone — each department seeing only what concerns them.",
-      "Etkinlikler bir dosyada, disiplin bir defterde, veli geri bildirimleri WhatsApp'ta, görevler toplantıda. Manage Smarter bunları tek bir platformda toplar; her personel telefonundan açar, her birim yalnızca kendi alanını görür."],
-cta_wa:["تواصل معنا","Talk to us","Bize ulaşın"],
-cta_try:["جرّب النظام الآن","Try the system now","Sistemi hemen deneyin"],
-nav_try:["جرّب النظام","Try it","Deneyin"],
-try_note:["نسخة تجريبية كاملة لمدرسة افتراضية، بدون تسجيل.","A full demo of a sample school — no sign-up.","Örnek bir okulun tam demosu — kayıt gerekmez."],
-cta_sys:["ادخل المدرسة ←","Enter the school →","Okula gir →"],
-hnote:["تعمل بالعربية والتركية والإنجليزية · على الموبايل والكمبيوتر",
-       "Works in Arabic, Turkish and English · on phone and desktop",
-       "Arapça, Türkçe ve İngilizce · telefon ve bilgisayarda"],
-asm_state:["بيانات مدرستك مبعثرة في كل مكان","Your school's data is scattered everywhere","Okulunuzun verileri her yere dağılmış"],
-orb_alt:["عناصر المدرسة المبعثرة — الطلاب والمعلمون والإدارة والملفات — تتجمع حول Manage Smarter في نظام واحد مترابط","Scattered school pieces — students, teachers, offices, files — come together around Manage Smarter as one connected system","Dağınık okul parçaları — öğrenciler, öğretmenler, idare, dosyalar — Manage Smarter etrafında tek bir sistemde birleşir"],
-orb_n:{st:["الطلاب","Students","Öğrenciler"],te:["المعلمون","Teachers","Öğretmenler"],of:["الإدارة","Office","İdare"],dp:["الأقسام","Departments","Bölümler"],dc:["الملفات","Files","Dosyalar"],at:["المهام","Tasks","Görevler"],ca:["التقويم","Calendar","Takvim"],ds:["الانضباط","Discipline","Disiplin"]},
-orb_s:{st:["الطالب: ملفه الكامل في مكان واحد — المواقف، الملاحظات، والإجراءات.","Student: one complete file — incidents, notes and actions.","Öğrenci: tek bir eksiksiz dosya — olaylar, notlar ve işlemler."],
- te:["المعلم: يسجّل الموقف من تليفونه في أقل من دقيقة، ويكمل يومه.","Teacher: logs an incident from the phone in under a minute, and carries on.","Öğretmen: telefonundan bir dakikadan kısa sürede kaydeder."],
- of:["الإدارة: شاشة واحدة لكل الأقسام، بدون جمع تقارير يدوية.","Leadership: one screen for every department — no manual report chasing.","Yönetim: her bölüm için tek ekran."],
- dp:["الأقسام: كل قسم يرى ما يخصه فقط، ولا يرى غيره.","Departments: each sees only its own work, nothing more.","Bölümler: her biri yalnız kendi işini görür."],
- dc:["الملفات: نسخة واحدة صحيحة بدل ثلاث نسخ متضاربة.","Files: one correct version instead of three conflicting ones.","Dosyalar: üç çelişkili kopya yerine tek doğru sürüm."],
- at:["المهام: مين مطلوب منه إيه، وإمتى يسلّم، وحالتها الآن.","Tasks: who owes what, by when, and where it stands now.","Görevler: kim, ne zaman, hangi durumda."],
- ca:["التقويم: خطة السنة كاملة، وتنبيه فوري عند تعارض المواعيد.","Calendar: the full year, with an instant clash alert.","Takvim: tüm yıl ve anında çakışma uyarısı."],
- ds:["الانضباط والإرشاد: من الموقف إلى الإجراء إلى الإغلاق، موثّق بالكامل.","Discipline & guidance: from incident to action to closure, fully recorded.","Disiplin: olaydan işleme ve kapanışa kadar kayıtlı."]},
-orb_hint:["اسحب لتدوير النظام · اضغط أي عنصر","Drag to rotate · tap any part","Döndürmek için sürükleyin"],
-orb_f:[["ملف الطالب يصل إلى المكتب المختص فورًا","A student's file reaches the right office instantly","Öğrenci dosyası anında doğru ofise ulaşır"],
-       ["المعلم ينجز مهمته، والقسم يرى الصورة كاملة","Teachers finish their tasks, the department sees the full picture","Öğretmen görevini bitirir, bölüm tüm resmi görür"],
-       ["الإدارة ترى التقويم والانضباط في شاشة واحدة","Leadership sees calendar and discipline on one screen","Yönetim takvimi ve disiplini tek ekranda görür"]],
-w_h:["مدرستك كلها… في منصة واحدة","Your whole school, on one platform","Tüm okulunuz tek platformda"],
-w_sub:["من الفصل إلى مكتب المدير: كل قسم يرى ما يخصه، وكل معلومة تصل لمكانها.","From the classroom to the principal's office: each department sees what concerns it, and every piece of information reaches its place.","Sınıftan müdür odasına: her bölüm kendini ilgilendireni görür, her bilgi yerine ulaşır."],
-ws_t:["الطلاب","Students","Öğrenciler"],ws_p:["ملف كل طالب في مكانه","Every student's file in its place","Her öğrencinin dosyası yerinde"],
-wt_t:["المعلمون","Teachers","Öğretmenler"],wt_p:["المهام والمتابعة من الموبايل","Tasks and follow-up from their phone","Görevler ve takip telefondan"],
-wa_t:["الأنشطة والتقويم","Activities & calendar","Etkinlikler ve takvim"],wa_p:["خطة السنة بدون تعارض مواعيد","The year's plan with no date clashes","Çakışmasız yıllık plan"],
-wg_t:["الإرشاد والانضباط","Guidance & discipline","Rehberlik ve disiplin"],wg_p:["متابعة كل طالب بهدوء ووضوح","Follow each student calmly and clearly","Her öğrenciyi sakin ve net takip"],
-wo_t:["الإدارة","Leadership","Yönetim"],wo_p:["كل الأقسام في شاشة واحدة","Every department on one screen","Tüm bölümler tek ekranda"],
-wc_t:["جرّب النظام الآن","Try the system now","Sistemi şimdi deneyin"],wc_p:["مدرسة تجريبية كاملة، بدون تسجيل","A full sample school, no sign-up","Tam örnek okul, kayıt yok"],
-st_k:["قصة يوم واحد","One day at school","Bir okul günü"],
-st_h:["يوسف، حصة، وملاحظة اتكتبت في دفتر.","Yusuf, a lesson, and a note written in a notebook.","Yusuf, bir ders ve deftere yazılan bir not."],
-st_s:["ده مش عرض مميزات. ده يوم عادي في مدرسة عادية، وفين بالظبط بتضيع المعلومة.","This isn't a feature list. It's an ordinary day in an ordinary school — and exactly where the information gets lost.","Bu bir özellik listesi değil. Sıradan bir okulda sıradan bir gün ve bilginin tam olarak nerede kaybolduğu."],
-f1_t:["٧:٤٥ صباحًا","7:45 in the morning","Sabah 7:45"],
-f1_p:["يوسف يدخل من بوابة المدرسة. يوم عادي، ومعاه ألف تفصيلة بتبدأ مع الجرس.","Yusuf walks through the school gate. An ordinary day — and a thousand details that start with the bell.","Yusuf okul kapısından girer. Sıradan bir gün ve zille başlayan bin ayrıntı."],
-f2_t:["في الحصة","In the lesson","Derste"],
-f2_p:["ذهنه مشغول بموقف حصل إمبارح. المعلم لاحظ، وكتب ملاحظة… في دفتره هو.","His mind is on something that happened yesterday. The teacher notices, and writes a note — in his own notebook.","Aklı dün olanlarda. Öğretmen fark eder ve bir not alır — kendi defterine."],
-f3_t:["آخر اليوم","End of the day","Günün sonunda"],
-f3_p:["الملاحظة في دفتر، والحضور في ملف، وكلام ولي الأمر في محادثة. محدش شايف الصورة كاملة.","The note is in a notebook, the list is in a file, the parent's message is in a chat. Nobody sees the whole picture.","Not defterde, liste dosyada, velinin mesajı sohbette. Kimse bütün resmi görmüyor."],
-f4_t:["الحل مش نظام جديد لكل مشكلة","The answer isn't a new system for every problem","Cevap, her soruna yeni bir sistem değil"],
-f4_p:["كل أداة جديدة بتضيف مكان جديد تدوّر فيه. المدرسة محتاجة مكان واحد، مش عشرة.","Every new tool adds one more place to search. A school needs one place, not ten.","Her yeni araç, aranacak bir yer daha ekler. Okulun on yere değil tek bir yere ihtiyacı var."],
-f5_t:["مفتاح واحد لمدرسة كاملة","One key for the whole school","Tüm okul için tek anahtar"],
-f5_p:["التقويم، الانضباط والإرشاد، المهام، وملاحظات أولياء الأمور — كلها جوه Manage Smarter، وكل قسم يفتح اللي يخصه بس.","Calendar, discipline and guidance, tasks and parent notes — all inside Manage Smarter, and each department opens only its own part.","Takvim, disiplin, görevler ve veli notları — hepsi Manage Smarter içinde; her bölüm yalnız kendi kısmını açar."],
-f6_t:["وبعدها، اليوم بيعدي أهدى","And then the day runs quieter","Ve gün daha sakin geçer"],
-f6_p:["الملاحظة وصلت للمسؤول عنها، والمتابعة اتقفلت، وكل حاجة اتسجلت في مكانها.","The note reached the person responsible, the follow-up was closed, and everything was recorded where it belongs.","Not sorumlusuna ulaştı, takip kapandı ve her şey ait olduğu yere kaydedildi."],
-film_k:["مفتاح واحد لمدرسة كاملة","One key for the whole school","Tüm okul için tek anahtar"],
-film_s:["التقويم، الانضباط والإرشاد، المهام، وأولياء الأمور — في منصة واحدة.","Calendar, discipline and guidance, tasks and parents — in one platform.","Takvim, disiplin, görevler ve veliler — tek platformda."],
-asm_btn:["نظّمها","Organize it","Düzenle"],
-asm_btn2:["أعِد الفوضى","Scatter again","Tekrar dağıt"],
-
-ch_h:["الفوضى لا تظهر في يوم واحد","Disorder never arrives in one day","Dağınıklık bir günde oluşmaz"],
-ch_sub:["تتراكم ملفًا بعد ملف، حتى تصبح الإدارة عملًا كاملًا بجانب العمل.",
-        "It builds up one file at a time, until administration becomes a full job beside the job.",
-        "Dosya dosya birikir; sonunda yönetim, işin yanında ayrı bir işe dönüşür."],
-ch1b:["نسخ Excel لا يعرف أحد أيها الأحدث","Excel copies and nobody knows which is current","Hangisinin güncel olduğu bilinmeyen Excel kopyaları"],
-ch1p:["كل موظف عنده نسخة، والدمج يدوي في آخر الأسبوع.",
-      "Everyone keeps a copy, and merging happens by hand at the end of the week.",
-      "Herkeste bir kopya var; birleştirme hafta sonu elle yapılıyor."],
-ch2b:["معلومة عن ولي أمر تضيع في محادثة","A parent's concern lost inside a chat","Bir sohbette kaybolan veli konusu"],
-ch2p:["قِيلت لمشرف، ولم تصل للقسم المسؤول، ولم يتابعها أحد.",
-      "Told to one supervisor, never reaching the department that could act on it.",
-      "Bir müdür yardımcısına söylendi, ilgili birime hiç ulaşmadı."],
-ch3b:["نشاط يصطدم بأسبوع امتحانات","An activity landing on an exam week","Sınav haftasına denk gelen etkinlik"],
-ch3p:["لأن التقويم موجود في ثلاثة أماكن مختلفة.",
-      "Because the calendar lives in three different places.",
-      "Çünkü takvim üç ayrı yerde duruyor."],
-ch4b:["تقرير نهاية الفصل يُجمع في ليلة","A term report assembled overnight","Bir gecede toplanan dönem raporu"],
-ch4p:["بدل أن يُبنى من بيانات تُسجَّل أول بأول.",
-      "Instead of building itself from data logged as it happens.",
-      "Anında kaydedilen verilerden kendiliğinden oluşması gerekirken."],
-
-sy_h:["أنظمة تعمل معًا، لا أدوات متفرقة","Systems that work together, not separate tools","Ayrı araçlar değil, birlikte çalışan sistemler"],
-sy_sub:["ابدأ بنظام واحد وأضف الباقي وقتما تحتاج. الحساب واحد لكل الأنظمة، والصلاحيات تُحدَّد لكل موظف على حدة.",
-        "Start with one system and add the rest when you need them. One account covers all of them, with permissions set per staff member.",
-        "Tek bir sistemle başlayın, gerektiğinde diğerlerini ekleyin. Tek hesap hepsini kapsar; yetkiler personel bazında belirlenir."],
-s1h:["التقويم والأنشطة: بلا تعارض في المواعيد","Calendar & activities: no clashing dates","Takvim ve etkinlikler: çakışan tarih yok"],
-s1p:["خطة السنة كاملة: الأنشطة والرحلات والاجتماعات والامتحانات، مع تنبيه فوري عند أي تعارض في المواعيد.",
-     "The full year in one plan — activities, trips, meetings and exams — flagging any clash the moment it appears.",
-     "Tüm yıl tek planda: etkinlikler, geziler, toplantılar ve sınavlar; çakışmalar anında işaretlenir."],
-s1t:["يمكن نشره لأولياء الأمور برابط عام","Publishable to parents via a public link","Velilere herkese açık bağlantıyla yayınlanabilir"],
-s2h:["الانضباط والإرشاد: حالة موثّقة حتى الإغلاق","Discipline & guidance: every case documented to closure","Disiplin ve rehberlik: kapanışa kadar belgelenmiş vaka"],
-s2p:["تسجيل الحالات ومتابعتها حتى الإغلاق، وسجل متصل لكل طالب بدل أوراق متفرقة.",
-     "Log incidents and follow them to closure, with one connected record per student instead of loose paperwork.",
-     "Vakaları kaydedin ve kapanana dek izleyin; dağınık evrak yerine öğrenci başına tek kayıt."],
-s3h:["أولياء الأمور: كل ملاحظة لها مسؤول","Parents: every note has an owner","Veliler: her notun bir sorumlusu var"],
-s3p:["كل تواصل مع الأسرة يُسجَّل ويُحال للقسم المختص ويُتابَع، مع تقارير رضا جاهزة في موعدها.",
-     "Every family contact is logged, referred to the right department and followed up, with satisfaction reports ready on schedule.",
-     "Her veli teması kaydedilir, doğru birime yönlendirilir ve takip edilir; memnuniyet raporları zamanında hazır olur."],
-s4h:["مهام الفريق: من المسؤول ومتى","Team tasks: who owns it and by when","Ekip görevleri: kim ve ne zaman"],
-s4p:["ما طُلب من مَن ومتى يُسلَّم — بدل متابعة القرارات في مجموعات الواتساب.",
-     "Who was asked for what, and when it is due — instead of chasing decisions through WhatsApp groups.",
-     "Kimden ne istendi, ne zaman teslim — kararları WhatsApp gruplarında kovalamak yerine."],
-s5h:["التسجيل والاستبقاء: اعرف قرار الأسرة مبكرًا","Enrolment & retention: know the family's decision early","Kayıt ve devamlılık: ailenin kararını erken öğrenin"],
-s5p:["متابعة نية الاستمرار لكل أسرة مبكرًا، وتصنيف الحالات المعرّضة للانسحاب قبل أن يصبح القرار نهائيًا.",
-     "Track each family's intention to continue early, and flag at-risk cases before the decision becomes final.",
-     "Her ailenin devam niyetini erkenden izleyin; karar kesinleşmeden riskli durumları işaretleyin."],
-s6h:["تقارير الإدارة: جاهزة في دقيقة","Management reports: ready in a minute","Yönetim raporları: bir dakikada hazır"],
-s6p:["الأرقام تُحسب من البيانات المسجّلة، فالتقرير يُطبع في دقيقة بدل أن يُجمع في ليلة.",
-     "Figures are calculated from the records themselves, so a report prints in a minute instead of taking a night.",
-     "Rakamlar kayıtlardan hesaplanır; rapor bir gecede değil bir dakikada çıkar."],
-
-hw_h:["البداية أسبوع واحد","One week to start","Başlangıç bir hafta"],
-hw_sub:["لا تركيب على أجهزة، ولا تدريب طويل. الموظف يفتح رابطًا ويسجّل دخوله.",
-        "Nothing to install, no long training. Staff open a link and sign in.",
-        "Kurulum yok, uzun eğitim yok. Personel bir bağlantı açıp giriş yapar."],
-w1h:["نجلس معك ساعة","An hour together","Birlikte bir saat"],
-w1p:["نفهم كيف تعمل مدرستك اليوم، وأي نظام يستحق أن يبدأ أولًا.",
-     "We map how your school works today and which system is worth starting with.",
-     "Okulunuzun bugünkü işleyişini ve hangi sistemle başlamanın değdiğini belirleriz."],
-w2h:["نجهّز النظام باسم مدرستك","We set it up in your school's name","Sistemi okulunuzun adına kurarız"],
-w2p:["شعاركم وصفوفكم وأسماء أقسامكم، وبياناتكم الحالية تُنقل من ملفات Excel.",
-     "Your logo, your grades, your department names — and your existing Excel data moved across.",
-     "Logonuz, sınıflarınız, birim adlarınız; mevcut Excel verileriniz aktarılır."],
-w3h:["نفتح الحسابات ونمشي معكم","Accounts open, and we stay with you","Hesaplar açılır, yanınızdayız"],
-w3p:["كل موظف بصلاحياته، ومتابعة معكم في أول شهر استخدام.",
-     "Each member of staff with their own permissions, and support through the first month of use.",
-     "Her personel kendi yetkisiyle; ilk kullanım ayı boyunca destek."],
-
-tr_h:["ما تسأل عنه الإدارة قبل التوقيع","What management asks before signing","Yönetimin imzadan önce sorduğu"],
-t1h:["بياناتكم في أوروبا","Your data sits in Europe","Verileriniz Avrupa'da"],
-t1p:["خوادم في فرانكفورت مع نسخ احتياطية يومية، لا على جهاز موظف.",
-     "Servers in Frankfurt with daily backups — not on a staff member's laptop.",
-     "Frankfurt'ta sunucular ve günlük yedekler — personelin dizüstünde değil."],
-t2h:["كل مدرسة معزولة","Each school is sealed off","Her okul yalıtılmış"],
-t2p:["العزل مطبَّق داخل قاعدة البيانات نفسها، لا بإخفاء الشاشات.",
-     "Isolation is enforced inside the database itself, not by hiding screens.",
-     "Yalıtım ekran gizleyerek değil, veritabanının içinde uygulanır."],
-t3h:["صلاحيات لكل موظف","Permissions per person","Kişi bazında yetki"],
-t3p:["موظف التسجيل يرى التسجيل، ومسؤول الانضباط يرى الانضباط، والإدارة ترى الكل.",
-     "Enrolment staff see enrolment, the discipline lead sees discipline, management sees everything.",
-     "Kayıt personeli kaydı, disiplin sorumlusu disiplini, yönetim hepsini görür."],
-t4h:["بياناتكم تخرج معكم","Your data leaves with you","Verileriniz sizinle çıkar"],
-t4p:["في أي وقت تستخرجونها كاملة بصيغة Excel — لا احتجاز للبيانات.",
-     "Export everything to Excel whenever you want. No data held hostage.",
-     "İstediğiniz an her şeyi Excel olarak dışa aktarın. Veri rehin tutulmaz."],
-
-pr_h:["التسعير حسب حجم المدرسة","Priced by the size of the school","Okul büyüklüğüne göre fiyat"],
-pr_sub:["اشتراك سنوي يشمل التجهيز والتدريب والدعم والتحديثات. لا رسوم تركيب منفصلة.",
-        "An annual subscription covering setup, training, support and updates. No separate installation fee.",
-        "Kurulum, eğitim, destek ve güncellemeleri kapsayan yıllık abonelik. Ayrı kurulum ücreti yok."],
-p1h:["نظام واحد","Single system","Tek sistem"],
-p1per:["سنويًا للنظام الواحد · حتى ٢٥٠ طالب، ويزيد السعر تدريجيًا مع العدد","per year per system · up to 250 students, rising gradually with size","sistem başına yıllık · 250 öğrenciye kadar, sayıyla kademeli artar"],
-p1a:["نظام واحد تختاره","One system of your choice","Seçtiğiniz bir sistem"],
-p1b:["مستخدمون بلا حد","Unlimited users","Sınırsız kullanıcı"],
-p1c:["نقل بياناتكم الحالية","Your existing data moved across","Mevcut verilerinizin aktarımı"],
-p2h:["المدرسة كاملة","Whole school","Okul geneli"],
-p2per:["سنويًا · حتى ١٢٠٠ طالب","per year · up to 1,200 students","yıllık · 1.200 öğrenciye kadar"],
-p2a:["كل الأنظمة","All systems","Tüm sistemler"],
-p2b:["صلاحيات مفصّلة لكل قسم","Detailed permissions per department","Birim bazında ayrıntılı yetki"],
-p2c:["تقويم عام لأولياء الأمور","Public calendar for parents","Veliler için herkese açık takvim"],
-p2d:["تدريب للفريق ومتابعة شهر","Team training and a month of support","Ekip eğitimi ve bir ay destek"],
-p3h:["مجموعة مدارس","School group","Okul grubu"],
-p3per:["سنويًا · عدة فروع","per year · multiple campuses","yıllık · birden fazla kampüs"],
-p3a:["لوحة تجمع كل الفروع","One dashboard across all campuses","Tüm kampüsleri kapsayan tek panel"],
-p3b:["تقارير مقارنة بين المدارس","Comparative reports between schools","Okullar arası karşılaştırmalı raporlar"],
-p3c:["تعديلات خاصة بمجموعتكم","Adjustments specific to your group","Grubunuza özel düzenlemeler"],
-pr_cta:["اطلب عرضًا","Request a quote","Teklif isteyin"],
-pr_full:["الأسعار التفصيلية وعرض السعر","Full pricing & quote builder","Detaylı fiyatlar ve teklif"],
-ch_t1:["كل الأنظمة في شاشة واحدة","Every system on one screen","Tüm sistemler tek ekranda"],
-ch_t2:["التقويم: لا تعارض في المواعيد","Calendar: no clashing dates","Takvim: çakışan tarih yok"],
-ch_t3:["أولياء الأمور: كل ملاحظة تُتابَع","Parents: every note followed up","Veliler: her not takip edilir"],
-ch_t4:["الانضباط: سجلّ واحد لكل طالب","Discipline: one record per student","Disiplin: her öğrenciye tek kayıt"],
-ch_t5:["المهام: مَن المسؤول ومتى","Tasks: who owns what, by when","Görevler: kim, ne zaman"],
-ch_t6:["الصلاحيات: كل موظف يرى ما يخصّه","Permissions: each role sees its part","Yetkiler: herkes kendi alanını görür"],
-phone_cap:["لقطة حقيقية من داخل النظام","A real look inside the system","Sistemin içinden gerçek bir görüntü"],
-pr_q:["عرض سعر خلال ٢٤ ساعة","Quote within 24 hours","24 saatte teklif"],
-pr_note:["الأرقام النهائية تُحدَّد بعد مكالمة قصيرة — عدد الطلاب والأنظمة المطلوبة يغيّران السعر.",
-         "Final figures follow a short call — student numbers and the systems you need change the price.",
-         "Kesin rakamlar kısa bir görüşmeden sonra belirlenir; öğrenci sayısı ve sistemler fiyatı değiştirir."],
-
-co_h:["ابدأ بمكالمة","Start with a call","Bir görüşmeyle başlayın"],
-co_sub:["احكِ لنا كيف تدار مدرستك اليوم، ونقول لك بصراحة إن كان النظام مناسبًا لكم أم لا.",
-        "Tell us how your school is run today and we'll tell you honestly whether this fits.",
-        "Okulunuzun bugün nasıl yönetildiğini anlatın; size açıkça uygun olup olmadığını söyleyelim."],
-co_wa:["واتساب","WhatsApp","WhatsApp"],
-co_mail:["البريد الإلكتروني","Email","E-posta"],
-s1h0:["التقويم والأنشطة","Calendar & activities","Takvim ve etkinlikler"],
-s2h0:["الانضباط والإرشاد","Discipline & guidance","Disiplin ve rehberlik"],
-s3h0:["أولياء الأمور","Parents","Veliler"],
-s4h0:["مهام الفريق","Team tasks","Ekip görevleri"],
-s5h0:["التسجيل والاستبقاء","Enrolment & retention","Kayıt ve devamlılık"],
-s6h0:["تقارير الإدارة","Management reports","Yönetim raporları"],
-pr_q1:["ابتداءً من ٣٠٠$ سنويًا","From $300 per year","Yılda 300$'dan başlayan"],
-pr_q2:["خصم حتى ١٠٪ على الباقة كاملة","Up to 10% off the full bundle","Tüm pakette %10'a kadar indirim"],
-pr_q3:["عرض خاص للمجموعات","Special group offer","Gruplara özel teklif"],
-pr_free:["مدرستك فوق ١٠٠٠ طالب؟ تحصل على خدمة مجانية عند اشتراكك في خدمتين أو أكثر.","Over 1,000 students? One service is free when you take two or more.","1.000 öğrenciyi aşan okullarda iki veya daha fazla hizmette bir hizmet ücretsizdir."],
-ba_h:["كيف يتغيّر يوم العمل","How the working day changes","Çalışma günü nasıl değişir"],
-ba_b:["قبل","Before","Önce"],
-ba_a:["بعد","After","Sonra"],
-ba1b:["الأنشطة في ملف Excel يعرفه شخص واحد","Activities live in an Excel file only one person understands","Etkinlikler yalnızca bir kişinin bildiği Excel dosyasında"],
-ba1a:["خطة سنة واحدة يراها الجميع، وتنبيه قبل أي تعارض","One year plan everyone sees, with a warning before any clash","Herkesin gördüğü tek yıllık plan, çakışmadan önce uyarı"],
-ba2b:["ملاحظات أولياء الأمور تضيع في الواتساب","Parent messages get lost in WhatsApp","Veli mesajları WhatsApp'ta kaybolur"],
-ba2a:["كل ملاحظة لها مسؤول وموعد إغلاق","Every note has an owner and a close date","Her notun sorumlusu ve kapanış tarihi var"],
-ba3b:["الانضباط في دفتر لا يُقارَن ولا يُتابَع","Discipline sits in a notebook nobody can compare or follow","Disiplin kayıtları takip edilemeyen bir defterde"],
-ba3a:["سجلّ واحد لكل طالب، ويُعرف من سجّل كل حالة","One record per student, and who logged each case is known","Her öğrenciye tek kayıt, her vakayı kimin girdiği bellidir"],
-ba4b:["تقرير الإدارة يُجمع في ليلة كاملة","The management report takes a whole night to assemble","Yönetim raporu bir gece sürer"],
-ba4a:["يُطبع في دقيقة من البيانات المسجّلة","Printed in a minute from recorded data","Kayıtlı verilerden bir dakikada basılır"],
-ba5b:["كل موظف يرى كل شيء، أو لا يرى شيئًا","Everyone sees everything, or nothing","Herkes ya her şeyi görür ya hiçbir şeyi"],
-ba5a:["كل موظف يرى ما يخصّه فقط","Each person sees only their part","Herkes yalnızca kendi alanını görür"],
-priv_h:["عملاؤنا ليسوا على هذه الصفحة، عن قصد.","Our clients are not on this page — on purpose.","Müşterilerimiz bu sayfada yok — bilerek."],
-priv_p:["السوق صغير والمدارس تفضّل الخصوصية، فلا نذكر أسماء المدارس ولا نعرض بياناتها. تجرّبون النظام على مدرسة افتراضية كاملة، ولا يُنقل أي بيان حقيقي إلا بعد اتفاق مكتوب.","The market is small and schools value privacy, so we never name a school or show its data. You try the system on a complete sample school, and no real data moves until there is a written agreement.","Pazar küçük ve okullar gizliliğe önem verir; bu yüzden hiçbir okulun adını veya verisini göstermeyiz. Sistemi tam bir örnek okulda denersiniz; yazılı anlaşma olmadan gerçek veri aktarılmaz."],
-qf_h:["اطلب عرضًا خلال ٢٤ ساعة","Request a quote within 24 hours","24 saatte teklif isteyin"],
-qf_s:["املأ ثلاث خانات وسيصلنا طلبك جاهزًا على واتساب.","Fill three fields and your request reaches us ready on WhatsApp.","Üç alanı doldurun, talebiniz WhatsApp'ta hazır ulaşsın."],
-qf_school:["اسم المدرسة","School name","Okul adı"],
-qf_school_ph:["مثال: مدرسة ...","e.g. ... School","örn. ... Okulu"],
-qf_stud:["عدد الطلاب تقريبًا","Approx. number of students","Yaklaşık öğrenci sayısı"],
-qf_stud_ph:["450","450","450"],
-qf_name:["اسمك ووظيفتك","Your name and role","Adınız ve görevi"],
-qf_name_ph:["الاسم، المدير / المنسق","Name, principal / coordinator","Ad, müdür / koordinatör"],
-qf_sys:["الأنظمة التي تهمّك","Systems you are interested in","İlgilendiğiniz sistemler"],
-qf_wa:["أرسل الطلب عبر واتساب","Send via WhatsApp","WhatsApp ile gönder"],
-qf_mail:["أو بالبريد الإلكتروني","Or by email","Veya e-posta ile"],
-qf_call:["احجز مكالمة ٢٠ دقيقة","Book a 20-minute call","20 dakikalık görüşme ayarla"],
-qf_note:["لا نحفظ بياناتك على الموقع: الطلب يُفتح في واتساب أو بريدك لتراجعه قبل أن ترسله.","We store nothing on this site: the request opens in WhatsApp or your mail app for you to review before sending.","Bu sitede veri saklamayız: talep göndermeden önce gözden geçirmeniz için WhatsApp'ta veya e-postanızda açılır."],
-pv:["الخصوصية","Privacy","Gizlilik"],
-qm_hi:["مرحبًا، أودّ عرض سعر لـ Manage Smarter.","Hello, I would like a Manage Smarter quote.","Merhaba, Manage Smarter için teklif almak istiyorum."],
-qm_school:["المدرسة","School","Okul"],
-qm_stud:["عدد الطلاب","Students","Öğrenci sayısı"],
-qm_name:["الاسم والوظيفة","Name and role","Ad ve görev"],
-qm_sys:["الأنظمة","Systems","Sistemler"],
-qm_call:["مرحبًا، أودّ حجز مكالمة ٢٠ دقيقة بخصوص Manage Smarter.","Hello, I would like to book a 20-minute call about Manage Smarter.","Merhaba, Manage Smarter hakkında 20 dakikalık bir görüşme ayarlamak istiyorum."],
-qm_sub:["طلب عرض سعر — Manage Smarter","Quote request — Manage Smarter","Teklif talebi — Manage Smarter"],
-ft:["أنظمة تشغيل للمدارس والمؤسسات التعليمية",
-    "Operating systems for schools and education groups",
-    "Okullar ve eğitim kurumları için işletim sistemleri"]
+n1:["القطاعات","Sectors","Sektörler"],n2:["الأنظمة","Systems","Sistemler"],n3:["كيف يبدأ","How it starts","Nasıl başlar"],n4:["الأسعار","Pricing","Fiyatlar"],n5:["خدماتنا الإضافية","More services","Ek hizmetler"],
+login:["دخول","Log in","Giriş"],
+pill:["منصة واحدة لإدارة أي مؤسسة","One platform to run any organization","Her kurumu yönetmek için tek platform"],
+h1a:["تعمل في عشرة أماكن.","runs in ten places.","on farklı yerde çalışıyor."],
+h1b:["اجمعها في مكان واحد.","Bring it into one.","Hepsini tek yerde toplayın."],
+sub:["مدرسة، شركة، عيادة، صيدلية أو وكالة تسويق: Manage Smarter يبني لك إدارة مفصّلة على طريقة عملك. كل موظف يفتحها من تليفونه، ويرى ما يخصه فقط.","A school, a company, a clinic, a pharmacy or a marketing agency: Manage Smarter shapes the system around the way you work. Every staff member opens it on their phone and sees only what is theirs.","Okul, şirket, klinik, eczane ya da pazarlama ajansı: Manage Smarter sistemi sizin çalışma şeklinize göre kurar. Her çalışan telefonundan açar ve yalnızca kendisini ilgilendireni görür."],
+try:["جرّب النظام الآن","Try the live demo","Canlı demoyu deneyin"],talk:["تواصل معنا","Talk to us","Bize ulaşın"],
+langsline:["بالعربية والتركية والإنجليزية · على الموبايل والكمبيوتر","Arabic, Turkish and English · phone and computer","Arapça, Türkçe ve İngilizce · telefon ve bilgisayar"],
+live:["مباشر","Live","Canlı"],sample:["بيانات توضيحية لمؤسسات افتراضية","Sample data for example organizations","Örnek kurumlar için örnek veriler"],
+k1:["القطاعات","Sectors","Sektörler"],s1h:["قالب جاهز لكل قطاع","A ready template for every sector","Her sektör için hazır şablon"],
+s1p:["كل مؤسسة تختار قالب قطاعها والأنظمة اللي تحتاجها بس. المسميات والمراحل والتقارير تتظبط على شغلكم، مش العكس.","Each organization picks its sector template and only the systems it needs. Names, stages and reports are set to fit your work, not the other way round.","Her kurum kendi sektör şablonunu ve yalnızca ihtiyaç duyduğu sistemleri seçer. Adlar, aşamalar ve raporlar sizin işinize göre ayarlanır."],
+ready:["متاح الآن","Available now","Şimdi hazır"],soon:["قيد الإطلاق","Launching soon","Yakında"],ondem:["حسب الطلب","On request","Talebe göre"],
+otherh:["مؤسستك مش في القائمة؟","Your sector is not listed?","Sektörünüz listede yok mu?"],
+other1:["نبدأ من النواة المشتركة","We start from the shared core","Ortak çekirdekten başlarız"],other2:["ونبني قالب على طريقة عملكم","and build a template around your work","ve işinize göre bir şablon kurarız"],
+k2:["النواة المشتركة","Shared core","Ortak çekirdek"],s2h:["أساس واحد تحت كل القطاعات","One foundation under every sector","Tüm sektörlerin altında tek temel"],
+s2p:["ابدأ بنظام واحد وأضف الباقي وقتما تحتاج. حساب واحد لكل الأنظمة، والصلاحيات لكل موظف على حدة.","Start with one system and add the rest when you need them. One account for every system, with permissions set per staff member.","Tek sistemle başlayın, gerisini ihtiyaç duydukça ekleyin. Tüm sistemler için tek hesap, her çalışana ayrı yetki."],
+k3:["الفرق","The difference","Fark"],s3h:["كيف يتغيّر يوم العمل","How the workday changes","İş günü nasıl değişir"],
+k4:["كيف يبدأ","How it starts","Nasıl başlar"],s4h:["البداية أسبوع واحد","Up and running in one week","Bir haftada başlarsınız"],
+s4p:["لا تركيب على أجهزة، ولا تدريب طويل. الموظف يفتح رابطًا ويسجّل دخوله.","Nothing to install and no long training. Staff open a link and sign in.","Kurulum yok, uzun eğitim yok. Çalışan bir bağlantı açar ve giriş yapar."],
+st1h:["نجلس معك ساعة","One hour with you","Sizinle bir saat"],st1p:["نفهم كيف تعمل مؤسستك اليوم، وأي نظام يبدأ أولًا.","We learn how your organization works today and which system should come first.","Kurumunuzun bugün nasıl çalıştığını ve hangi sistemle başlanacağını anlarız."],
+st2h:["نجهّز النظام باسمك","We set it up in your name","Sistemi sizin adınıza kurarız"],st2p:["شعاركم وأقسامكم ومراحل عملكم، وبياناتكم تُنقل من Excel أو نظامكم القديم.","Your logo, departments and stages, with your data moved over from Excel or your old system.","Logonuz, bölümleriniz ve iş aşamalarınız; verileriniz Excel'den veya eski sisteminizden aktarılır."],
+st3h:["نفتح الحسابات ونمشي معكم","We open accounts and stay with you","Hesapları açar, yanınızda oluruz"],st3p:["كل موظف بصلاحياته، والمدير يرى فريقه كله، ومتابعة أول شهر.","Each staff member with their own permissions, managers see their whole team, and we follow up in the first month.","Her çalışan kendi yetkisiyle, yönetici tüm ekibini görür; ilk ay sizinle takip ederiz."],
+k5:["الأمان","Security","Güvenlik"],s5h:["ما تسأل عنه الإدارة قبل التوقيع","What management asks before signing","Yönetimin imzadan önce sordukları"],
+k6:["الأسعار","Pricing","Fiyatlar"],s6h:["حسب القطاع وحجم المؤسسة","By sector and size","Sektöre ve büyüklüğe göre"],
+s6p:["اشتراك يشمل التجهيز والتدريب والدعم والتحديثات. الرقم النهائي يُحدَّد بعد مكالمة قصيرة.","The subscription covers setup, training, support and updates. The final figure is set after a short call.","Abonelik kurulum, eğitim, destek ve güncellemeleri kapsar. Son fiyat kısa bir görüşmeden sonra belirlenir."],
+pr1h:["المدارس","Schools","Okullar"],pr1v:["من ٣٠٠$ سنويًا","From $300 / year","Yıllık 300$'dan"],pr1p:["للنظام الواحد، حتى ٢٥٠ طالب، ويزيد تدريجيًا مع العدد.","Per system, up to 250 students, rising gradually with size.","Sistem başına, 250 öğrenciye kadar; sayıyla kademeli artar."],pr1a:["الأسعار التفصيلية للمدارس","Detailed school pricing","Okullar için ayrıntılı fiyatlar"],
+pr2h:["الشركات والمؤسسات","Companies and organizations","Şirketler ve kurumlar"],pr2v:["باقات شهرية","Monthly plans","Aylık paketler"],pr2p:["حسب عدد المستخدمين والأنظمة المطلوبة.","Based on the number of users and the systems you need.","Kullanıcı sayısına ve ihtiyaç duyulan sistemlere göre."],
+pr3h:["المجموعات والفروع","Groups and branches","Gruplar ve şubeler"],pr3v:["عرض خاص","Custom offer","Özel teklif"],pr3p:["لوحة تجمع كل الفروع وتقارير مقارنة.","One board for every branch, with comparison reports.","Tüm şubeleri toplayan tek pano ve karşılaştırmalı raporlar."],
+k7:["تواصل","Contact","İletişim"],s7h:["ابدأ بمكالمة","Start with a call","Bir görüşmeyle başlayın"],
+s7p:["احكِ لنا كيف تُدار مؤسستك اليوم، ونقول لك بصراحة إن كان النظام مناسبًا لكم أم لا.","Tell us how your organization runs today and we will tell you honestly whether the system fits.","Kurumunuzun bugün nasıl yönetildiğini anlatın; sistemin size uygun olup olmadığını açıkça söyleyelim."],
+wa:["واتساب","WhatsApp","WhatsApp"],mail:["البريد الإلكتروني","Email","E-posta"],
+fo:["اسم المؤسسة","Organization name","Kurum adı"],ft:["نوع المؤسسة","Type of organization","Kurum türü"],fs:["عدد الموظفين تقريبًا","Approximate number of staff","Yaklaşık çalışan sayısı"],fw:["اسمك ووظيفتك","Your name and role","Adınız ve göreviniz"],
+fwa:["أرسل الطلب عبر واتساب","Send on WhatsApp","WhatsApp ile gönder"],fmail:["أو بالبريد","Or by email","Ya da e-posta ile"],
+fnote:["لا نحفظ بياناتك على الموقع: الطلب يُفتح في واتساب أو بريدك لتراجعه قبل أن ترسله.","We store nothing on this site: the request opens in WhatsApp or your email so you can check it before sending.","Bu sitede hiçbir şey saklamayız: talep WhatsApp'ta veya e-postanızda açılır, göndermeden önce kontrol edersiniz."],
+qhi:["مرحبًا، أودّ معرفة المزيد عن Manage Smarter.","Hello, I would like to know more about Manage Smarter.","Merhaba, Manage Smarter hakkında bilgi almak istiyorum."],
+qorg:["المؤسسة","Organization","Kurum"],qtype:["النوع","Type","Tür"],qsize:["عدد الموظفين","Staff","Çalışan sayısı"],qname:["الاسم والوظيفة","Name and role","Ad ve görev"],qsub:["طلب عرض — Manage Smarter","Request — Manage Smarter","Talep — Manage Smarter"],
+priv:["الخصوصية","Privacy","Gizlilik"],foot:["أنظمة تشغيل للمؤسسات والشركات","Operating systems for organizations and companies","Kurumlar ve şirketler için işletim sistemleri"],
+title:["Manage Smarter — إدارة مؤسستك في مكان واحد","Manage Smarter — run your organization in one place","Manage Smarter — kurumunuzu tek yerden yönetin"]
 };
+const types=[["مدرسة","School","Okul"],["شركة","Company","Şirket"],["عيادة","Clinic","Klinik"],["صيدلية","Pharmacy","Eczane"],["وكالة تسويق","Marketing agency","Pazarlama ajansı"],["أخرى","Other","Diğer"]];
+const icon={school:'<path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',company:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/>',clinic:'<path d="M12 21s-8-5-8-11a5 5 0 019-3 5 5 0 019 3c0 6-8 11-8 11z"/><path d="M12 9v5M9.5 11.5h5"/>',pharmacy:'<rect x="4" y="9" width="16" height="7" rx="3.5"/><path d="M12 9v7"/>',agency:'<path d="M4 14l12-6v10L4 14z"/><path d="M16 9a4 4 0 010 8M7 15l1 5h3"/>',other:'<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>'};
+const S=[
+ {k:'school',ready:1,t:["مدرستك","Your school","Okulunuz"],n:types[0],h:["المدارس","Schools","Okullar"],org:["مدرسة النور","Al Noor School","Nur Okulu"],
+  mods:[["الرئيسية","Home","Ana sayfa"],["التقويم","Calendar","Takvim"],["الانضباط","Discipline","Disiplin"],["أولياء الأمور","Parents","Veliler"],["المهام","Tasks","Görevler"],["الحضور","Attendance","Yoklama"]],
+  kp:[[["أنشطة الشهر","Activities","Etkinlikler"],18],[["حالات مفتوحة","Open cases","Açık vakalar"],4],[["ملاحظات","Notes","Notlar"],12]],
+  rows:[[["رحلة الصف التاسع","Grade 9 trip","9. sınıf gezisi"],["الخميس","Thursday","Perşembe"]],[["حالة انضباط: 8ب","Discipline case: 8B","Disiplin vakası: 8B"],["قيد المتابعة","In follow-up","Takipte"]],[["اجتماع أولياء الأمور","Parents meeting","Veli toplantısı"],["الأحد","Sunday","Pazar"]]],
+  toast:["ملاحظة جديدة من ولي أمر","New note from a parent","Bir veliden yeni not"],
+  c:[["التقويم والأنشطة بلا تعارض","Calendar and activities with no clashes","Çakışmasız takvim ve etkinlikler"],["الانضباط والإرشاد حتى الإغلاق","Discipline and guidance until closed","Kapanana kadar disiplin ve rehberlik"],["أولياء الأمور والحضور","Parents and attendance","Veliler ve yoklama"]]},
+ {k:'company',t:["شركتك","Your company","Şirketiniz"],n:types[1],h:["الشركات والسيلز","Companies and sales","Şirketler ve satış"],org:["شركة الأفق للخدمات","Horizon Services","Ufuk Hizmetleri"],
+  mods:[["الرئيسية","Home","Ana sayfa"],["العملاء المحتملين","Leads","Potansiyel müşteriler"],["الصفقات","Deals","Fırsatlar"],["المهام","Tasks","Görevler"],["الفريق","Team","Ekip"],["التقارير","Reports","Raporlar"]],
+  kp:[[["ليدز اليوم","Leads today","Bugünkü adaylar"],27],[["صفقات مفتوحة","Open deals","Açık fırsatlar"],41],[["تحويل %","Conversion %","Dönüşüm %"],18]],
+  rows:[[["ليد جديد من فيسبوك","New Facebook lead","Facebook'tan yeni aday"],["أحمد","Ahmed","Ahmet"]],[["عرض سعر: شركة البناء","Quote: building firm","Teklif: inşaat firması"],["تفاوض","Negotiation","Pazarlık"]],[["متابعة عميل قديم","Follow up past client","Eski müşteri takibi"],["بكرة 11","Tomorrow 11","Yarın 11"]]],
+  toast:["ليد جديد من فيسبوك اتوزّع على أحمد","New Facebook lead assigned to Ahmed","Facebook'tan yeni aday Ahmet'e atandı"],
+  c:[["الليدز من فيسبوك والموقع","Leads from Facebook and your website","Facebook ve web sitesinden adaylar"],["الصفقات بمراحل تحددها","Deals in stages you define","Sizin belirlediğiniz aşamalarda fırsatlar"],["حساب لكل سيلز ومدير للفريق","An account per salesperson and one for the manager","Her satışçıya hesap, ekip yöneticisine bir hesap"]]},
+ {k:'clinic',t:["عيادتك","Your clinic","Kliniğiniz"],n:types[2],h:["العيادات والسياحة العلاجية","Clinics and medical tourism","Klinikler ve sağlık turizmi"],org:["مركز الشفاء الطبي","Shifa Medical Center","Şifa Tıp Merkezi"],
+  mods:[["الرئيسية","Home","Ana sayfa"],["المرضى","Patients","Hastalar"],["الحجوزات","Bookings","Randevular"],["الوصول والفندق","Arrival and hotel","Varış ve otel"],["المهام","Tasks","Görevler"],["التقارير","Reports","Raporlar"]],
+  kp:[[["استفسارات","Enquiries","Talepler"],63],[["حجوزات","Bookings","Randevular"],9],[["وصول","Arrivals","Varışlar"],3]],
+  rows:[[["مريض جديد من فيسبوك","New patient from Facebook","Facebook'tan yeni hasta"],["تقييم","Assessment","Değerlendirme"]],[["وصول مريض من الأردن","Patient arriving from Jordan","Ürdün'den hasta varışı"],["الثلاثاء","Tuesday","Salı"]],[["تقرير طبي مرفوع","Medical report uploaded","Tıbbi rapor yüklendi"],["عند الطبيب","With the doctor","Doktorda"]]],
+  toast:["حجز جديد اتأكد","New booking confirmed","Yeni randevu onaylandı"],
+  c:[["ملف مريض كامل","A full patient file","Eksiksiz hasta dosyası"],["الحجز والوصول والفندق","Booking, arrival and hotel","Randevu, varış ve otel"],["متابعة الاستفسار حتى الحجز","From enquiry to booking","Talepten randevuya takip"]]},
+ {k:'pharmacy',t:["صيدليتك","Your pharmacy","Eczaneniz"],n:types[3],h:["الصيدليات","Pharmacies","Eczaneler"],org:["صيدليات الرحمة","Rahma Pharmacies","Rahme Eczaneleri"],
+  mods:[["الرئيسية","Home","Ana sayfa"],["الفروع","Branches","Şubeler"],["الورديات","Shifts","Vardiyalar"],["المهام","Tasks","Görevler"],["الموردين","Suppliers","Tedarikçiler"],["التقارير","Reports","Raporlar"]],
+  kp:[[["فروع","Branches","Şubeler"],3],[["مهام اليوم","Tasks today","Bugünkü görevler"],14],[["طلبات","Orders","Siparişler"],5]],
+  rows:[[["وردية فرع المركز","Main branch shift","Merkez şube vardiyası"],["مكتملة","Done","Tamam"]],[["طلب من المورد","Supplier order","Tedarikçi siparişi"],["في الطريق","On the way","Yolda"]],[["جرد الشهر","Monthly stock count","Aylık sayım"],["الفرع الثاني","Branch 2","2. şube"]]],
+  toast:["طلب المورد وصل الفرع","Supplier order reached the branch","Tedarikçi siparişi şubeye ulaştı"],
+  c:[["الفروع والورديات","Branches and shifts","Şubeler ve vardiyalar"],["مهام الفريق في كل فرع","Team tasks in every branch","Her şubede ekip görevleri"],["متابعة طلبات الموردين","Supplier orders tracked","Tedarikçi siparişlerinin takibi"]]},
+ {k:'agency',t:["وكالتك","Your agency","Ajansınız"],n:types[4],h:["وكالات التسويق","Marketing agencies","Pazarlama ajansları"],org:["وكالة ومضة","Wamda Agency","Wamda Ajans"],
+  mods:[["الرئيسية","Home","Ana sayfa"],["العملاء","Clients","Müşteriler"],["الحملات","Campaigns","Kampanyalar"],["تقويم النشر","Content calendar","Yayın takvimi"],["المهام","Tasks","Görevler"],["التقارير","Reports","Raporlar"]],
+  kp:[[["عملاء","Clients","Müşteriler"],12],[["منشورات","Posts","Gönderiler"],38],[["حملات","Campaigns","Kampanyalar"],5]],
+  rows:[[["منشور عميل المطعم","Restaurant client post","Restoran müşterisi gönderisi"],["موافقة","Approval","Onay"]],[["حملة رمضان","Ramadan campaign","Ramazan kampanyası"],["تصميم","Design","Tasarım"]],[["تقرير شهري","Monthly report","Aylık rapor"],["الخميس","Thursday","Perşembe"]]],
+  toast:["العميل وافق على المنشور","The client approved the post","Müşteri gönderiyi onayladı"],
+  c:[["ملف لكل عميل","A file for every client","Her müşteriye bir dosya"],["الحملات وتقويم النشر","Campaigns and content calendar","Kampanyalar ve yayın takvimi"],["موافقة العميل على المحتوى","Client approval on content","İçerikte müşteri onayı"]]}
+];
+const intro=["مؤسستك","Your organization","Kurumunuz"];
+const core=[[["نواة واحدة، وكل قطاع ياخد قالبه","One core, a template for every sector","Tek çekirdek, her sektöre bir şablon"],["التقويم والمهام والصلاحيات والتقارير مشتركة، والقالب يضيف لغة قطاعك ومراحله.","Calendar, tasks, permissions and reports are shared; the template adds your sector's words and stages.","Takvim, görevler, yetkiler ve raporlar ortaktır; şablon sektörünüzün dilini ve aşamalarını ekler."]],
+ [["التقويم","Calendar","Takvim"],["كل المواعيد في خطة واحدة يراها الجميع","Every date in one plan everyone can see","Herkesin gördüğü tek planda tüm tarihler"]],
+ [["المهام والمشاريع","Tasks and projects","Görevler ve projeler"],["من المسؤول ومتى يُسلَّم","Who owns it and when it is due","Kimin sorumlu olduğu ve ne zaman teslim"]],
+ [["الصلاحيات","Permissions","Yetkiler"],["كل موظف يرى ما يخصه، والمدير يرى فريقه","Each person sees their own work; managers see their team","Herkes kendi işini, yönetici ekibini görür"]],
+ [["الإشعارات","Notifications","Bildirimler"],["تنبيه فوري عند الجديد والمتأخر","Instant alerts for new and overdue items","Yeni ve geciken işler için anında uyarı"]],
+ [["التقارير","Reports","Raporlar"],["الأرقام تُحسب من البيانات المسجّلة","Figures come from the data you record","Rakamlar kaydedilen veriden hesaplanır"]],
+ [["سجل الأمان","Audit log","Denetim kaydı"],["يُعرف من سجّل وغيّر كل شيء","See who recorded and changed what","Kimin neyi kaydettiği ve değiştirdiği bilinir"]]];
+const ba=[[["الشغل في ملفات Excel يعرفها شخص واحد","Work lives in Excel files one person knows","İş, tek kişinin bildiği Excel dosyalarında"],["نظام واحد يراه كل من يحتاجه","One system everyone who needs it can see","İhtiyacı olan herkesin gördüğü tek sistem"]],
+ [["المتابعات تضيع في الواتساب","Follow-ups get lost in WhatsApp","Takipler WhatsApp'ta kayboluyor"],["كل طلب له مسؤول وموعد إغلاق","Every request has an owner and a close date","Her talebin bir sorumlusu ve kapanış tarihi var"]],
+ [["المدير يسأل كل موظف عن شغله","The manager chases everyone for updates","Yönetici herkese işini soruyor"],["المدير يرى الفريق كله في شاشة","The manager sees the whole team on one screen","Yönetici tüm ekibi tek ekranda görür"]],
+ [["التقرير يُجمع في ليلة كاملة","A report takes a whole night","Bir rapor bütün gece sürüyor"],["يُطبع في دقيقة من البيانات المسجّلة","It prints in a minute from recorded data","Kayıtlı veriden bir dakikada çıkar"]]];
+const trust=[[["بياناتكم في أوروبا","Your data stays in Europe","Verileriniz Avrupa'da"],["خوادم في فرانكفورت، لا على جهاز موظف.","Servers in Frankfurt, not on a staff laptop.","Sunucular Frankfurt'ta, bir çalışanın bilgisayarında değil."]],
+ [["كل مؤسسة معزولة","Every organization is isolated","Her kurum ayrı tutulur"],["العزل داخل قاعدة البيانات نفسها، فلا ترى مؤسسة بيانات غيرها.","Isolation is enforced inside the database, so no organization sees another's data.","Ayrım veritabanının içinde uygulanır; hiçbir kurum diğerinin verisini görmez."]],
+ [["صلاحيات لكل موظف","Permissions per person","Kişi başına yetki"],["السيلز يرى عملاءه، والمدير يرى فريقه، والإدارة ترى الكل.","Sales see their clients, managers their team, leadership everything.","Satışçı kendi müşterilerini, yönetici ekibini, yönetim her şeyi görür."]],
+ [["بياناتكم تخرج معكم","Your data leaves with you","Verileriniz sizinle gider"],["تستخرجونها كاملة بصيغة Excel في أي وقت.","Export all of it to Excel at any time.","İstediğiniz zaman tamamını Excel olarak alırsınız."]]];
+const extra=[["مؤسسات الخدمات","Service companies","Hizmet şirketleri"],["الجمعيات","Associations","Dernekler"],["مراكز التدريب","Training centers","Eğitim merkezleri"]];
 
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const $=id=>document.getElementById(id), $$=s=>[...document.querySelectorAll(s)];
+const T=a=>a[LI];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=0,timer,tt,first=true;
+const count=(el,to)=>{if(reduce){el.textContent=to;return}let t0=null;const f=t=>{t0??=t;const p=Math.min((t-t0)/900,1);el.textContent=Math.round(to*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+function show(i,quiet){cur=i;const s=S[i];$('orgname').textContent=T(s.org);
+ $('side').innerHTML=s.mods.map((m,j)=>`<div style="animation-delay:${j*60}ms">${esc(T(m))}</div>`).join('');
+ $('main').innerHTML=`<div class="kpis">${s.kp.map(k=>`<div class="kpi"><small>${esc(T(k[0]))}</small><strong data-v="${k[1]}">0</strong></div>`).join('')}</div><div class="chart">${'<span></span>'.repeat(9)}</div><div class="rows">${s.rows.map((r,j)=>`<div class="row" style="animation-delay:${250+j*120}ms"><span>${esc(T(r[0]))}</span><span class="tag">${esc(T(r[1]))}</span></div>`).join('')}</div>`;
+ $$('.kpi strong').forEach(e=>count(e,+e.dataset.v));
+ requestAnimationFrame(()=>$$('.chart span').forEach((b,j)=>b.style.height=(25+((j*37+i*23)%70))+'%'));
+ $$('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+ const r=$('rot'),w=first?T(intro):T(s.t);first=false;
+ if(quiet){r.textContent=w}else{r.classList.add('out');setTimeout(()=>{r.textContent=w;r.classList.remove('out')},300)}
+ clearTimeout(tt);$('toast').classList.remove('on');tt=setTimeout(()=>{$('toastT').textContent=T(s.toast);$('toast').classList.add('on')},1600);
+}
+function auto(){clearInterval(timer);if(!reduce)timer=setInterval(()=>show((cur+1)%S.length),4500)}
 function paint(){
-  document.documentElement.lang=L[LI];
-  document.documentElement.dir=LI===0?"rtl":"ltr";
-  $$("[data-i]").forEach(e=>{
-    const v=D[e.dataset.i]; if(!v) return;
-    e.textContent=v[LI];
-    if(e.dataset.i==="h1"){e.innerHTML=v[LI].split("\n").map(x=>`<span style="display:block">${x}</span>`).join("");}
-  });
-  $$(".langs button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.l===L[LI]));
-  $$("[data-alt]").forEach(e=>e.alt=D[e.dataset.alt][LI]);
-  $$("[data-ph]").forEach(e=>e.placeholder=D[e.dataset.ph][LI]);
-  if(window.ORB) ORB.paint();
-  document.title = LI===0 ? "Manage Smarter — إدارة مدرسية في مكان واحد"
-    : LI===1 ? "Manage Smarter — school operations in one place"
-    : "Manage Smarter — okul yönetimi tek yerde";
+ const h=document.documentElement;h.lang=L[LI];h.dir=LI===0?"rtl":"ltr";document.title=T(D.title);
+ $$("[data-i]").forEach(e=>{const v=D[e.dataset.i];if(v)e.textContent=T(v)});
+ $$(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===L[LI]));
+ $('chips').setAttribute('aria-label',T(D.ft));
+ $('chips').innerHTML=S.map((s,i)=>`<button class="chip" type="button" data-i="${i}" aria-pressed="${i===cur}">${esc(T(s.n))}</button>`).join('');
+ const words=[...S.map(s=>T(s.h)),...extra.map(T)];
+ $('track').innerHTML=[...words,...words].map(w=>`<span>${esc(w)}</span>`).join('');
+ $('sectorCards').innerHTML=S.map(s=>`<div class="card rv vis"><span class="state${s.ready?'':' soon'}">${esc(T(s.ready?D.ready:D.soon))}</span><div class="ico"><svg viewBox="0 0 24 24">${icon[s.k]}</svg></div><h3>${esc(T(s.h))}</h3><ul>${s.c.map(x=>`<li>${esc(T(x))}</li>`).join('')}</ul></div>`).join('')+`<div class="card rv vis"><span class="state soon">${esc(T(D.ondem))}</span><div class="ico"><svg viewBox="0 0 24 24">${icon.other}</svg></div><h3>${esc(T(D.otherh))}</h3><ul><li>${esc(T(D.other1))}</li><li>${esc(T(D.other2))}</li></ul></div>`;
+ $('bento').innerHTML=core.map((c,i)=>`<div class="card rv vis">${i?'':'<div class="orbit"><i></i></div>'}<h3>${esc(T(c[0]))}</h3><p class="small" style="margin:0">${esc(T(c[1]))}</p></div>`).join('');
+ $('ba').innerHTML=ba.map(r=>`<div class="rv vis"><span>${esc(T(r[0]))}</span><em>←</em><span>${esc(T(r[1]))}</span></div>`).join('');
+ $('trust').innerHTML=trust.map(t=>`<div class="card rv vis"><h3>${esc(T(t[0]))}</h3><p class="small" style="margin:0">${esc(T(t[1]))}</p></div>`).join('');
+ const sel=$('qType'),sv=sel.selectedIndex;sel.innerHTML=types.map(t=>`<option>${esc(T(t))}</option>`).join('');sel.selectedIndex=Math.max(0,sv);
+ show(cur,true);
 }
-$$(".langs button").forEach(b=>b.onclick=()=>{LI=L.indexOf(b.dataset.l);paint();});
-$("#yr").textContent=new Date().getFullYear();
-paint();
+$$(".langs button").forEach(b=>b.onclick=()=>{LI=L.indexOf(b.dataset.l);try{localStorage.setItem("ms_lang",L[LI])}catch(e){}paint()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){show(+b.dataset.i);auto()}});
+$('yr').textContent=new Date().getFullYear();
+paint();auto();
+first=false;
 
-/* quote request: builds the message locally, nothing is stored or sent from this page */
-(function(){
-  const g=k=>D[k][LI], v=id=>($("#"+id).value||"").trim();
-  function msg(){
-    const sys=$$("#qSys input:checked").map(c=>g("s"+c.value+"h0")).join(LI===0?"، ":", ");
-    const l=[g("qm_hi")];
-    if(v("qSchool")) l.push(g("qm_school")+": "+v("qSchool"));
-    if(v("qStud")) l.push(g("qm_stud")+": "+v("qStud"));
-    if(v("qName")) l.push(g("qm_name")+": "+v("qName"));
-    if(sys) l.push(g("qm_sys")+": "+sys);
-    return l.join("\n");
-  }
-  const wa=t=>window.open("https://wa.me/905432295764?text="+encodeURIComponent(t),"_blank","noopener");
-  $("#qWa").onclick=()=>wa(msg());
-  $("#qCall").onclick=()=>wa(g("qm_call"));
-  $("#qMail").onclick=()=>{location.href="mailto:info@managesmarter.app?subject="+encodeURIComponent(g("qm_sub"))+"&body="+encodeURIComponent(msg());};
-})();
+const v=id=>($(id).value||"").trim();
+const msg=()=>{const l=[T(D.qhi)];if(v('qOrg'))l.push(T(D.qorg)+": "+v('qOrg'));l.push(T(D.qtype)+": "+$('qType').value);if(v('qSize'))l.push(T(D.qsize)+": "+v('qSize'));if(v('qName'))l.push(T(D.qname)+": "+v('qName'));return l.join("\n")};
+$('f').addEventListener('submit',e=>{e.preventDefault();window.open("https://wa.me/905432295764?text="+encodeURIComponent(msg()),"_blank","noopener")});
+$('qMail').onclick=()=>{location.href="mailto:info@managesmarter.app?subject="+encodeURIComponent(T(D.qsub))+"&body="+encodeURIComponent(msg())};
 
-/* demo panes: click to switch, and rotate on their own */
-const panes=$$(".pane"), tabs=$$(".tabs button");
-let pi=0, timer=null;
-function showPane(i){
-  pi=i;
-  panes.forEach((p,n)=>{p.classList.toggle("on",n===i);p.classList.remove("run");});
-  void panes[i].offsetWidth;            // restart the animation cleanly
-  panes[i].classList.add("run");
-  tabs.forEach((b,n)=>b.setAttribute("aria-selected",n===i));
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+$$('.rv.vis').forEach(e=>e.classList.remove('vis'));
+if(reduce||!('IntersectionObserver' in window)){$$('.rv,#steps').forEach(e=>e.classList.add('vis'))}
+else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('vis');io.unobserve(en.target)}}),{threshold:.12});
+ $$('.rv,#steps').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.transitionDelay=Math.min(sib.indexOf(el),5)*90+'ms';io.observe(el)})}
+
+const cv=$('net'),ctx=cv.getContext('2d');let W,H,P=[],run=false;
+const size=()=>{const d=devicePixelRatio||1;W=cv.width=cv.clientWidth*d;H=cv.height=cv.clientHeight*d;const n=Math.min(70,Math.round(cv.clientWidth*cv.clientHeight/26000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35*d,vy:(Math.random()-.5)*.35*d,g:Math.random()<.12}))};
+const draw=()=>{const d=devicePixelRatio||1;ctx.clearRect(0,0,W,H);const Lm=140*d;for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],dd=Math.hypot(a.x-b.x,a.y-b.y);if(dd<Lm){ctx.strokeStyle=`rgba(63,174,148,${(1-dd/Lm)*.28})`;ctx.lineWidth=d;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
+ for(const p of P){ctx.fillStyle=p.g?'#e0a24a':'#3fae94';ctx.beginPath();ctx.arc(p.x,p.y,(p.g?2.6:1.7)*d,0,7);ctx.fill()}
+ if(run)requestAnimationFrame(draw)};
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+if(reduce)draw();else{const vo=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&!document.hidden){if(!run){run=true;requestAnimationFrame(draw)}}else run=false}));vo.observe(cv);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)run=false;else if(!run){run=true;requestAnimationFrame(draw)}})}
 }
-function cycle(){clearInterval(timer);timer=setInterval(()=>showPane((pi+1)%panes.length),9000);}
-tabs.forEach((b,n)=>b.onclick=()=>{showPane(n);cycle();});
-if(panes.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){showPane(0);cycle();}
-
-/* hero: scattered school data -> one organized system.
-   Plain DOM + one small SVG. The animation loop runs only while the scene is visible. */
-window.ORB=(()=>{
-  if(!document.getElementById("orb")) return null;
-  const el=$("#orb"), svg=el.querySelector(".orb-lines"), dot=el.querySelector(".dot"),
-        cap=$("#orbCap"), btn=$("#asmBtn");
-  const RM=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const IC={
-    st:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/>',
-    te:'<circle cx="9" cy="7" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><path d="M15 4h6v7h-4"/>',
-    of:'<path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-5h6v5M9 9h.01M15 9h.01M9 13h.01M15 13h.01"/>',
-    dp:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
-    dc:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
-    at:'<path d="M4 6l2 2 3-3M4 13l2 2 3-3M4 20h.01"/><path d="M12 7h8M12 14h8M12 20h8"/>',
-    ca:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
-    ds:'<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>'
-  };
-  const K=["st","te","of","dp","dc","at","ca","ds"];
-  // hand-placed "mess": x,y as share of the stage, rotation in degrees
-  const MESS=[[.16,.18,-14],[.78,.14,11],[.30,.80,9],[.84,.66,-12],[.52,.30,17],[.12,.56,-8],[.64,.86,-17],[.46,.62,6]];
-  const FLOWS=[["st","dc","of"],["te","at","dp"],["of","ca","ds"]];
-  const N=K.map((k,i)=>{
-    const n=document.createElement("div");n.className="nd";n.dataset.k=k;
-    n.innerHTML=`<i><svg viewBox="0 0 24 24">${IC[k]}</svg></i><span></span>`;
-    el.appendChild(n);
-    const ln=document.createElementNS("http://www.w3.org/2000/svg","line");svg.appendChild(ln);
-    return {k,n,ln,i,p:0,x:0,y:0,base:i/K.length*Math.PI*2};
-  });
-  let W=0,H=0,org=false,t0=performance.now(),spin=0,vel=.00016,tilt=.36,tiltT=.36,
-      flow=0,flowAt=0,hold=0,run=false,seen=false,drag=null,story=null,storyT=0;
-
-  const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
-  function size(){W=el.clientWidth;H=el.clientHeight;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);}
-  function pos(o,now){
-    const mw=o.n.offsetWidth,mh=o.n.offsetHeight;
-    const m=MESS[o.i], wob=Math.sin(now/900+o.i*1.7);
-    const cx=m[0]*W+wob*4, cy=m[1]*H+Math.cos(now/1100+o.i)*4, cr=m[2]+wob*2;
-    const a=o.base+spin, R=Math.min(W*.4,H*.7);
-    const rx=W/2+Math.cos(a)*R, ry=H/2+Math.sin(a)*R*(tilt*1.25+.12);
-    const d=(Math.sin(a)+1)/2, sc=.84+.2*d;
-    const e=ease(o.p);
-    o.x=cx+(rx-cx)*e; o.y=cy+(ry-cy)*e;
-    o.x=Math.max(mw/2+4,Math.min(W-mw/2-4,o.x)); o.y=Math.max(mh/2+4,Math.min(H-mh/2-4,o.y));
-    const r=cr*(1-e), s=1+(sc-1)*e;
-    o.n.style.transform=`translate(${o.x-mw/2}px,${o.y-mh/2}px) rotate(${r}deg) scale(${s})`;
-    o.n.style.zIndex=org&&e>.5?(d>.5?8:4):3;
-    o.n.style.opacity=(1-e)*.92+e*(.62+.38*d);
-    o.ln.setAttribute("x1",W/2);o.ln.setAttribute("y1",H/2);
-    o.ln.setAttribute("x2",o.x);o.ln.setAttribute("y2",o.y);
-  }
-  function setFlow(f){
-    flow=f;const F=FLOWS[f];
-    N.forEach(o=>{const on=org&&F.includes(o.k);o.n.classList.toggle("hot",on);o.ln.classList.toggle("on",on);});
-    paint();
-  }
-  // dot travels: first -> core -> second -> core -> third
-  function dotAt(now){
-    const F=FLOWS[flow].map(k=>N.find(o=>o.k===k)), C={x:W/2,y:H/2};
-    const path=[F[0],C,F[1],C,F[2]], u=((now-flowAt)/2600)%1*4, seg=Math.floor(u), f=u-seg;
-    const A=path[seg],B=path[seg+1];
-    dot.style.transform=`translate(${A.x+(B.x-A.x)*f}px,${A.y+(B.y-A.y)*f}px)`;
-  }
-  function frame(now){
-    if(!run) return;
-    const dt=Math.min(now-(frame.last||now),50);frame.last=now;
-    if(!drag) spin+=vel*dt*(hold>now?.25:1);
-    vel+=(.00016-vel)*.02;
-    tilt+=(tiltT-tilt)*.08;
-    N.forEach(o=>{const target=org?1:0, k=org?Math.max(0,(now-t0)/1300-o.i*.06):(now-t0)/900;
-      o.p=org?Math.min(1,Math.max(o.p,k)):Math.max(0,Math.min(o.p,1-k));pos(o,now);});
-    if(org&&now>flowAt+7800&&hold<now){flowAt=now;setFlow((flow+1)%FLOWS.length);}
-    if(org&&N[N.length-1].p>=1) {el.classList.add("live");dotAt(now);} else el.classList.remove("live");
-    requestAnimationFrame(frame);
-  }
-  function start(){if(run||RM) return;run=true;frame.last=0;requestAnimationFrame(frame);}
-  function stop(){run=false;}
-  function set(o){
-    org=o;t0=performance.now();flowAt=t0;el.classList.toggle("chaos",!org);
-    if(RM){N.forEach(x=>{x.p=org?1:0;pos(x,0);});}
-    setFlow(0);start();
-  }
-  function paint(){
-    N.forEach(o=>o.n.querySelector("span").textContent=D.orb_n[o.k][LI]);
-    cap.textContent=story?D.orb_s[story][LI]:(org?D.orb_f[flow][LI]:D.asm_state[LI]);
-    btn.textContent=org?D.asm_btn2[LI]:D.asm_btn[LI];
-    if(RM) N.forEach(o=>pos(o,0));
-  }
-  btn.onclick=()=>set(!org);
-  N.forEach(o=>o.n.addEventListener("click",e=>{
-    e.stopPropagation(); if(!org){set(true);return;}
-    const f=FLOWS.findIndex(F=>F[0]===o.k)>=0?FLOWS.findIndex(F=>F[0]===o.k):FLOWS.findIndex(F=>F.includes(o.k));
-    hold=performance.now()+9000;flowAt=performance.now();setFlow(f);
-    story=o.k;cap.textContent=D.orb_s[o.k][LI];
-    clearTimeout(storyT);storyT=setTimeout(()=>{story=null;paint();},7000);
-  }));
-  // pointer: tilt the orbit with the mouse, spin it with a drag or swipe
-  el.addEventListener("pointermove",e=>{
-    const r=el.getBoundingClientRect();
-    if(e.pointerType==="mouse") tiltT=.22+.3*((e.clientY-r.top)/r.height);
-    if(drag){const dx=e.clientX-drag.x;drag.x=e.clientX;spin+=dx/r.width*2.4;vel=dx/r.width*.02;}
-  });
-  el.addEventListener("pointerdown",e=>{if(org&&!e.target.closest(".nd")) drag={x:e.clientX};});
-  addEventListener("pointerup",()=>drag=null);
-  el.addEventListener("pointerleave",()=>{tiltT=.36;});
-  new ResizeObserver(()=>{size();if(!run) N.forEach(o=>pos(o,performance.now()));}).observe(el);
-  new IntersectionObserver(es=>es.forEach(x=>{
-    if(x.isIntersecting){start(); if(!seen){seen=true; setTimeout(()=>{if(!org) set(true);},RM?0:1100);}}
-    else stop();
-  }),{threshold:.2}).observe(el);
-  document.addEventListener("visibilitychange",()=>document.hidden?stop():start());
-  size(); N.forEach(o=>pos(o,0));
-  return {paint};
-})();
-if(window.ORB) ORB.paint();
-
-/* 3D layer: reveal-from-depth on scroll, scroll-driven campus, pointer tilt on scene cards */
-(()=>{
-  const RM=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // reveal: also lift the existing sections' key blocks
-  $$(".chaos li,.sys article,#how li,.trust .wrap>*,#pricing .wrap>*,#faq details,#contact .wrap>*,section>.wrap>h2").forEach(e=>e.classList.add("rv"));
-  const rv=$$(".rv");
-  if(RM||!("IntersectionObserver" in window)){rv.forEach(e=>e.classList.add("on"));}
-  else{
-    const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){
-      const sib=[...x.target.parentElement.children].filter(c=>c.classList.contains("rv"));
-      x.target.style.transitionDelay=Math.min(sib.indexOf(x.target),5)*90+"ms";
-      x.target.classList.add("on");io.unobserve(x.target);}}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
-    rv.forEach(e=>io.observe(e));
-  }
-  if(RM) return;
-  // campus: tilted miniature that flattens and turns toward you as you scroll
-  const c=$("#campus"); if(!c) return; let px=0,py=0,tick=false;
-  function upd(){
-    tick=false;const r=c.getBoundingClientRect(),vh=innerHeight;
-    const p=Math.max(0,Math.min(1,(vh-r.top)/(vh+r.height*.4)));
-    const e=1-Math.pow(1-p,2);
-    c.style.setProperty("--rx",(16-15*e+py*5).toFixed(2)+"deg");
-    c.style.setProperty("--ry",(px*8).toFixed(2)+"deg");
-    c.style.setProperty("--rz",(-5+5*e).toFixed(2)+"deg");
-    c.style.setProperty("--sc",(.84+.16*e).toFixed(3));
-  }
-  const req=()=>{if(!tick){tick=true;requestAnimationFrame(upd);}};
-  addEventListener("scroll",req,{passive:true});addEventListener("resize",req);
-  c.parentElement.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();
-    px=(e.clientX-r.left)/r.width-.5;py=(e.clientY-r.top)/r.height-.5;req();});
-  c.parentElement.addEventListener("pointerleave",()=>{px=py=0;req();});
-  upd();
-  // scene cards: tilt toward the pointer (mouse and finger)
-  $$(".scn").forEach(card=>{
-    const inn=card.querySelector(".in");
-    const mv=e=>{const r=card.getBoundingClientRect();
-      const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-      inn.style.setProperty("--ty",(x*14).toFixed(1)+"deg");inn.style.setProperty("--tx",(-y*14).toFixed(1)+"deg");};
-    card.addEventListener("pointermove",mv);card.addEventListener("pointerdown",mv);
-    const rs=()=>{inn.style.setProperty("--ty","0deg");inn.style.setProperty("--tx","0deg");};
-    card.addEventListener("pointerleave",rs);card.addEventListener("pointerup",rs);card.addEventListener("pointercancel",rs);
-  });
-})();
-
-
-/* play the scene videos only while on screen; skip on data-saver or reduced motion */
-(()=>{
-  const vs=$$("video.sv"); if(!vs.length) return;
-  const save=navigator.connection&&navigator.connection.saveData;
-  if(save||window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const io=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;
-    if(x.isIntersecting){ if(!v.src){const wb=v.canPlayType('video/webm; codecs="vp9"');v.src=wb?v.dataset.src.replace(".mp4",".webm"):v.dataset.src;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});}
-      v.play().catch(()=>{}); } else v.pause();
-  }),{threshold:.25});
-  vs.forEach(v=>io.observe(v));
-})();
-
-/* play the scene videos only while on screen; skip on data-saver or reduced motion */
-(()=>{
-  const vs=$$("video.lv"); if(!vs.length) return;
-  const save=navigator.connection&&navigator.connection.saveData;
-  if(save||window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const io=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;
-    if(x.isIntersecting){ if(!v.src){const wb=v.canPlayType('video/webm; codecs="vp9"');v.src=wb?v.dataset.src.replace(".mp4",".webm"):v.dataset.src;v.addEventListener("playing",()=>v.classList.add("on"),{once:true});}
-      v.play().catch(()=>{}); } else v.pause();
-  }),{threshold:.25});
-  vs.forEach(v=>io.observe(v));
-})();
-</script>
-<script>
-/* the film runs behind the whole page: six shots in order, then it starts again */
-(()=>{
-  const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const save=navigator.connection&&navigator.connection.saveData;
-  const box=document.querySelector(".backdrop");
-  const band=document.querySelector(".film");
-  const N=6; let i=0, cur=null, next=null;
-  const mk=n=>{const v=document.createElement("video");v.muted=true;v.playsInline=true;v.setAttribute("playsinline","");
-    v.preload="auto";v.setAttribute("aria-hidden","true");const wb=v.canPlayType('video/webm; codecs="vp9"');
-    v.src="/assets/film/shot"+n+(wb?".webm":".mp4");return v;};
-  if(!RM && !save && box){
-    const step=()=>{
-      const v=next||mk(i+1); next=null;
-      box.appendChild(v); v.play().catch(()=>{});
-      v.classList.add("on");
-      if(cur){const old=cur;old.classList.remove("on");setTimeout(()=>old.remove(),1500);}
-      cur=v; i=(i+1)%N;
-      next=mk(i+1);                                  /* warm the next shot while this one plays */
-      v.onended=step;
-      box.querySelector("img.bp").src="/assets/film/shot"+(i+1)+".webp";
-    };
-    addEventListener('load',()=>setTimeout(step, innerWidth>820?400:1400),{once:true});
-    document.addEventListener("visibilitychange",()=>{if(!cur)return;document.hidden?cur.pause():cur.play().catch(()=>{});});
-  }
-  /* the one titled moment keeps its own clip of the key */
-  if(band && !RM && !save){
-    const v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");
-    v.preload="none";const wb=v.canPlayType('video/webm; codecs="vp9"');
-    v.src="/assets/film/shot5"+(wb?".webm":".mp4");
-    band.insertBefore(v,band.querySelector(".over"));
-    new IntersectionObserver(es=>es.forEach(x=>{
-      if(x.isIntersecting){v.play().catch(()=>{});v.classList.add("on");}else{v.pause();v.classList.remove("on");}
-    }),{threshold:.25}).observe(band);
-  }
-  document.querySelectorAll(".btn").forEach(b=>b.addEventListener("pointermove",e=>{
-    const r=b.getBoundingClientRect();b.style.setProperty("--bx",(e.clientX-r.left)+"px");
-    b.style.setProperty("--by2",(e.clientY-r.top)+"px");}));
-})();
-</script>
-
-<script>
-/* hero phone: plays the real app tour only while it is on screen */
-(()=>{const v=document.getElementById("tourv");if(!v)return;
-  const RM=matchMedia("(prefers-reduced-motion: reduce)").matches, save=navigator.connection&&navigator.connection.saveData;
-  if(RM||save)return;
-  let ready=false;
-  new IntersectionObserver(es=>es.forEach(x=>{
-    if(x.isIntersecting){
-      if(!ready){ready=true;v.src="/assets/film/app-tour-v2"+(v.canPlayType('video/webm; codecs="vp9"')?".webm":".mp4");
-        v.addEventListener("playing",()=>v.classList.add("on"),{once:true});}
-      v.play().catch(()=>{});
-    }else v.pause();
-  }),{threshold:.3}).observe(v);
-  const bs=[...document.querySelectorAll("#chap button")], ts=bs.map(b=>+b.dataset.t);
-  let cur=-1;
-  const sync=()=>{const t=v.currentTime,d=v.duration||14.13;let k=0;ts.forEach((x,n)=>{if(t>=x)k=n;});
-    const end=ts[k+1]??d, f=Math.min(1,(t-ts[k])/(end-ts[k]));
-    if(k!==cur){bs.forEach((b,n)=>{b.setAttribute("aria-current",n===k);if(n!==k)b.querySelector("s").style.width="0";});cur=k;
-      if(innerWidth<940){const b=bs[k],c=b.closest(".chap");c.scrollTo({left:b.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:"smooth"});}}
-    bs[k].querySelector("s").style.width=(f*100)+"%";
-    if(!v.paused)requestAnimationFrame(sync);};
-  v.addEventListener("play",()=>requestAnimationFrame(sync));
-  bs.forEach((b,n)=>b.addEventListener("click",()=>{if(!ready){ready=true;v.src="/assets/film/app-tour-v2"+(v.canPlayType('video/webm; codecs="vp9"')?".webm":".mp4");}
-    const go=()=>{v.currentTime=ts[n]+.02;v.play().catch(()=>{});v.classList.add("on");};
-    v.readyState>0?go():v.addEventListener("loadedmetadata",go,{once:true});}));
-})();
 </script>
 </body>
 </html>
