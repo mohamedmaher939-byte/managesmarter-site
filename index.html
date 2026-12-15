@@ -147,6 +147,30 @@ input:focus,select:focus{border-color:var(--g2)}
 footer{border-top:1px solid var(--line);color:var(--dim);padding:30px 0;font-size:14px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 footer nav{all:unset;display:flex;gap:16px;margin-inline-start:auto;flex-wrap:wrap}
+
+.fab{position:fixed;bottom:18px;inset-inline-end:18px;z-index:30;display:flex;align-items:center;gap:8px;min-height:54px;padding:0 18px;border-radius:999px;background:#25D366;color:#06210f;font:700 15px Tajawal;text-decoration:none;box-shadow:0 12px 30px #0008;animation:bob 3s ease-in-out infinite}
+.fab svg{width:24px;height:24px;fill:currentColor}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.regions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.region{display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font:700 17px Rubik}
+.region i{width:10px;height:10px;border-radius:50%;background:var(--gold);animation:ping 2.4s infinite}
+.wiz{padding:28px;border-radius:20px;background:linear-gradient(180deg,#ffffff0d,#ffffff05);border:1px solid var(--line)}
+.wsteps{display:flex;gap:8px;margin-bottom:18px}
+.wsteps span{flex:1;height:5px;border-radius:9px;background:#ffffff1a}
+.wsteps span.on{background:linear-gradient(90deg,var(--gold),var(--g2))}
+.wpane{display:none;animation:in .4s}.wpane.on{display:grid;gap:14px}
+.wq{font:700 20px Rubik}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #ffffff26;background:#06100d;color:var(--ink);font:500 15px Tajawal;cursor:pointer}
+.opt[aria-pressed=true]{border-color:var(--gold);background:#e0a24a22;color:#ffe2b5}
+.wnav{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.deck{border-radius:16px;overflow:hidden;border:1px solid #e0a24a55;background:#0e1f1a}
+.deck header{padding:18px 20px;background:linear-gradient(135deg,#2E6B5E,#1b4a40)}
+.deck header small{color:#cfe8e0}.deck header h3{margin:4px 0 0;font-size:22px}
+.deck dl{margin:0;padding:16px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}
+.deck dt{color:var(--dim)}.deck dd{margin:0}
+.deck ul{margin:0;padding-inline-start:1.1em}
+.deck .plan{margin:0 20px 18px;padding:12px 14px;border-radius:12px;background:#e0a24a14;border:1px solid #e0a24a44}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
 .rv.vis{opacity:1;transform:none}
 @media(max-width:1000px){.links{display:none}}
@@ -172,7 +196,7 @@ footer nav{all:unset;display:flex;gap:16px;margin-inline-start:auto;flex-wrap:wr
    <h1><span class="rot" id="rot"></span> <span data-i="h1a"></span><br><span data-i="h1b"></span></h1>
    <p class="sub" data-i="sub"></p>
    <div class="cta"><a class="btn p" href="https://app.managesmarter.app/?demo=1" target="_blank" rel="noopener" data-i="try"></a><a class="btn s" href="#contact" data-i="talk"></a></div>
-   <div class="small" data-i="langsline"></div>
+   <div class="small"><span data-i="langsline"></span> · <span data-i="regline"></span></div>
   </div>
   <div class="rv">
    <div class="stage">
@@ -232,16 +256,25 @@ footer nav{all:unset;display:flex;gap:16px;margin-inline-start:auto;flex-wrap:wr
    <a href="https://wa.me/905432295764" target="_blank" rel="noopener"><span data-i="wa"></span><b>+90 543 229 5764</b></a>
    <a href="mailto:info@managesmarter.app"><span data-i="mail"></span><b>info@managesmarter.app</b></a>
   </div>
+  <h3 style="margin-top:28px" data-i="regh"></h3>
+  <div class="regions" id="regions"></div>
  </div>
- <form id="f" class="rv">
-  <label><span data-i="fo"></span><input id="qOrg" autocomplete="organization"></label>
-  <label><span data-i="ft"></span><select id="qType"></select></label>
-  <label><span data-i="fs"></span><input id="qSize" inputmode="numeric"></label>
-  <label><span data-i="fw"></span><input id="qName" autocomplete="name"></label>
-  <div class="fbtn"><button class="btn p" type="submit" data-i="fwa"></button><button class="btn s" type="button" id="qMail" data-i="fmail"></button></div>
-  <p class="note" data-i="fnote"></p>
- </form>
+ <div class="wiz rv" id="wiz">
+  <div class="wsteps"><span class="on"></span><span></span><span></span><span></span></div>
+  <div class="wpane on" data-s="0"><div class="wq" data-i="w1"></div><div class="opts" id="wType"></div></div>
+  <div class="wpane" data-s="1"><div class="wq" data-i="w2"></div><div class="opts" id="wNeeds"></div><p class="note" data-i="w2n"></p></div>
+  <div class="wpane" data-s="2"><div class="wq" data-i="w3"></div>
+   <label><span data-i="fo"></span><input id="qOrg" autocomplete="organization"></label>
+   <label><span data-i="fc"></span><select id="qCountry"></select></label>
+   <label><span data-i="fs"></span><input id="qSize" inputmode="numeric"></label>
+   <label><span data-i="fw"></span><input id="qName" autocomplete="name"></label></div>
+  <div class="wpane" data-s="3"><div class="wq" data-i="w4"></div><div id="deck"></div>
+   <div class="fbtn"><button class="btn p" type="button" id="qWa" data-i="fwa"></button><button class="btn s" type="button" id="qMail" data-i="fmail"></button></div>
+   <p class="note" data-i="fnote"></p></div>
+  <div class="wnav" style="margin-top:16px"><button class="btn s sm" type="button" id="wBack" data-i="back"></button><button class="btn p sm" type="button" id="wNext" data-i="next"></button></div>
+ </div>
 </div></section>
+<a class="fab" href="https://wa.me/905432295764" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span data-i="fab"></span></a>
 
 <footer><div class="wrap"><span>© <span id="yr">2026</span> Manage Smarter · <span data-i="foot"></span></span>
  <nav aria-label="Footer"><a href="/services/" data-i="n5"></a><a href="/privacy/" data-i="priv"></a><a href="https://www.linkedin.com/company/145197827" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/managesmarter1" target="_blank" rel="noopener">Instagram</a></nav>
@@ -280,14 +313,29 @@ s6p:["اشتراك يشمل التجهيز والتدريب والدعم وال�
 pr1h:["المدارس","Schools","Okullar"],pr1v:["من ٣٠٠$ سنويًا","From $300 / year","Yıllık 300$'dan"],pr1p:["للنظام الواحد، حتى ٢٥٠ طالب، ويزيد تدريجيًا مع العدد.","Per system, up to 250 students, rising gradually with size.","Sistem başına, 250 öğrenciye kadar; sayıyla kademeli artar."],pr1a:["الأسعار التفصيلية للمدارس","Detailed school pricing","Okullar için ayrıntılı fiyatlar"],
 pr2h:["الشركات والمؤسسات","Companies and organizations","Şirketler ve kurumlar"],pr2v:["باقات شهرية","Monthly plans","Aylık paketler"],pr2p:["حسب عدد المستخدمين والأنظمة المطلوبة.","Based on the number of users and the systems you need.","Kullanıcı sayısına ve ihtiyaç duyulan sistemlere göre."],
 pr3h:["المجموعات والفروع","Groups and branches","Gruplar ve şubeler"],pr3v:["عرض خاص","Custom offer","Özel teklif"],pr3p:["لوحة تجمع كل الفروع وتقارير مقارنة.","One board for every branch, with comparison reports.","Tüm şubeleri toplayan tek pano ve karşılaştırmalı raporlar."],
-k7:["تواصل","Contact","İletişim"],s7h:["ابدأ بمكالمة","Start with a call","Bir görüşmeyle başlayın"],
-s7p:["احكِ لنا كيف تُدار مؤسستك اليوم، ونقول لك بصراحة إن كان النظام مناسبًا لكم أم لا.","Tell us how your organization runs today and we will tell you honestly whether the system fits.","Kurumunuzun bugün nasıl yönetildiğini anlatın; sistemin size uygun olup olmadığını açıkça söyleyelim."],
+k7:["تواصل","Contact","İletişim"],s7h:["اطلب اللي محتاجه في دقيقة","Ask for what you need in a minute","İhtiyacınızı bir dakikada iletin"],
+s7p:["اختار نوع مؤسستك واللي محتاجه، ويطلع لك ملخص بسيط تبعته لنا على واتساب. أو كلّمنا على طول.","Pick your organization type and what you need, get a short summary and send it to us on WhatsApp. Or just message us.","Kurum türünüzü ve ihtiyaçlarınızı seçin, kısa bir özet alın ve WhatsApp'tan gönderin. Ya da doğrudan yazın."],
 wa:["واتساب","WhatsApp","WhatsApp"],mail:["البريد الإلكتروني","Email","E-posta"],
 fo:["اسم المؤسسة","Organization name","Kurum adı"],ft:["نوع المؤسسة","Type of organization","Kurum türü"],fs:["عدد الموظفين تقريبًا","Approximate number of staff","Yaklaşık çalışan sayısı"],fw:["اسمك ووظيفتك","Your name and role","Adınız ve göreviniz"],
-fwa:["أرسل الطلب عبر واتساب","Send on WhatsApp","WhatsApp ile gönder"],fmail:["أو بالبريد","Or by email","Ya da e-posta ile"],
+fwa:["ابعته على واتساب","Send on WhatsApp","WhatsApp ile gönder"],fmail:["أو بالبريد","Or by email","Ya da e-posta ile"],
 fnote:["لا نحفظ بياناتك على الموقع: الطلب يُفتح في واتساب أو بريدك لتراجعه قبل أن ترسله.","We store nothing on this site: the request opens in WhatsApp or your email so you can check it before sending.","Bu sitede hiçbir şey saklamayız: talep WhatsApp'ta veya e-postanızda açılır, göndermeden önce kontrol edersiniz."],
 qhi:["مرحبًا، أودّ معرفة المزيد عن Manage Smarter.","Hello, I would like to know more about Manage Smarter.","Merhaba, Manage Smarter hakkında bilgi almak istiyorum."],
 qorg:["المؤسسة","Organization","Kurum"],qtype:["النوع","Type","Tür"],qsize:["عدد الموظفين","Staff","Çalışan sayısı"],qname:["الاسم والوظيفة","Name and role","Ad ve görev"],qsub:["طلب عرض — Manage Smarter","Request — Manage Smarter","Talep — Manage Smarter"],
+regline:["نشتغل في تركيا والخليج ومصر","We work in Türkiye, the Gulf and Egypt","Türkiye, Körfez ve Mısır'da çalışıyoruz"],
+regh:["نشتغل في","Where we work","Çalıştığımız yerler"],
+fab:["كلّمنا واتساب","Chat on WhatsApp","WhatsApp'tan yazın"],
+fc:["البلد","Country","Ülke"],
+w1:["مؤسستك إيه؟","What kind of organization are you?","Kurumunuz ne tür?"],
+w2:["محتاجين إيه؟ اختار اللي يهمك","What do you need? Pick what matters","Neye ihtiyacınız var? Önemli olanları seçin"],
+w2n:["تقدر تختار أكتر من حاجة.","You can pick more than one.","Birden fazla seçebilirsiniz."],
+w3:["عرّفنا بيكم","Tell us about you","Kendinizi tanıtın"],
+w4:["ده ملخص طلبك","Here is your request at a glance","Talebinizin özeti"],
+next:["التالي","Next","İleri"],back:["رجوع","Back","Geri"],again:["طلب جديد","New request","Yeni talep"],
+dk:["عرض مبدئي","Quick proposal","Kısa teklif"],dorg:["مؤسستكم","Your organization","Kurumunuz"],
+dtype:["النوع","Type","Tür"],dcountry:["البلد","Country","Ülke"],dsize:["عدد الموظفين","Staff","Çalışan"],dneeds:["الأنظمة المطلوبة","Systems needed","İstenen sistemler"],
+dplan:["اقتراحنا: نبدأ بـ «{x}» في أسبوع، ونضيف الباقي بالتدريج بعد ما فريقكم يتعود.","Our suggestion: start with “{x}” in one week, then add the rest step by step once your team is settled.","Önerimiz: bir haftada “{x}” ile başlayalım, ekibiniz alıştıkça diğerlerini adım adım ekleyelim."],
+dnone:["هنحددها مع بعض في المكالمة","We will choose them together on the call","Görüşmede birlikte belirleriz"],
+qneeds:["الأنظمة","Systems","Sistemler"],qcountry:["البلد","Country","Ülke"],
 priv:["الخصوصية","Privacy","Gizlilik"],foot:["أنظمة تشغيل للمؤسسات والشركات","Operating systems for organizations and companies","Kurumlar ve şirketler için işletim sistemleri"],
 title:["Manage Smarter — إدارة مؤسستك في مكان واحد","Manage Smarter — run your organization in one place","Manage Smarter — kurumunuzu tek yerden yönetin"]
 };
@@ -341,6 +389,7 @@ const trust=[[["بياناتكم في أوروبا","Your data stays in Europe",
  [["كل مؤسسة معزولة","Every organization is isolated","Her kurum ayrı tutulur"],["العزل داخل قاعدة البيانات نفسها، فلا ترى مؤسسة بيانات غيرها.","Isolation is enforced inside the database, so no organization sees another's data.","Ayrım veritabanının içinde uygulanır; hiçbir kurum diğerinin verisini görmez."]],
  [["صلاحيات لكل موظف","Permissions per person","Kişi başına yetki"],["السيلز يرى عملاءه، والمدير يرى فريقه، والإدارة ترى الكل.","Sales see their clients, managers their team, leadership everything.","Satışçı kendi müşterilerini, yönetici ekibini, yönetim her şeyi görür."]],
  [["بياناتكم تخرج معكم","Your data leaves with you","Verileriniz sizinle gider"],["تستخرجونها كاملة بصيغة Excel في أي وقت.","Export all of it to Excel at any time.","İstediğiniz zaman tamamını Excel olarak alırsınız."]]];
+const countries=[["تركيا","Türkiye","Türkiye"],["الخليج","The Gulf","Körfez"],["مصر","Egypt","Mısır"],["بلد آخر","Another country","Başka ülke"]];
 const extra=[["مؤسسات الخدمات","Service companies","Hizmet şirketleri"],["الجمعيات","Associations","Dernekler"],["مراكز التدريب","Training centers","Eğitim merkezleri"]];
 
 const $=id=>document.getElementById(id), $$=s=>[...document.querySelectorAll(s)];
@@ -360,6 +409,30 @@ function show(i,quiet){cur=i;const s=S[i];$('orgname').textContent=T(s.org);
  clearTimeout(tt);$('toast').classList.remove('on');tt=setTimeout(()=>{$('toastT').textContent=T(s.toast);$('toast').classList.add('on')},1600);
 }
 function auto(){clearInterval(timer);if(!reduce)timer=setInterval(()=>show((cur+1)%S.length),4500)}
+
+let ws=0,wt=-1,wn=new Set();
+const needsOf=i=>i>=0&&i<S.length?S[i].mods.slice(1):core.slice(1).map(c=>c[0]);
+const val=id=>($(id).value||"").trim();
+const picked=()=>[...wn].sort((a,b)=>a-b).map(i=>T(needsOf(wt)[i]));
+function deck(){const ns=picked(),org=val('qOrg')||T(D.dorg);
+ $('deck').innerHTML=`<div class="deck"><header><small>${esc(T(D.dk))} · Manage Smarter</small><h3>${esc(org)}</h3></header><dl><dt>${esc(T(D.dtype))}</dt><dd>${esc(T(types[wt]))}</dd><dt>${esc(T(D.dcountry))}</dt><dd>${esc($('qCountry').value)}</dd>${val('qSize')?`<dt>${esc(T(D.dsize))}</dt><dd>${esc(val('qSize'))}</dd>`:''}<dt>${esc(T(D.dneeds))}</dt><dd>${ns.length?`<ul>${ns.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:esc(T(D.dnone))}</dd></dl>${ns.length?`<p class="plan">${esc(T(D.dplan).replace('{x}',ns[0]))}</p>`:''}</div>`}
+function wpaint(){
+ $('wType').innerHTML=types.map((t,i)=>`<button class="opt" type="button" data-i="${i}" aria-pressed="${i===wt}">${esc(T(t))}</button>`).join('');
+ $('wNeeds').innerHTML=needsOf(wt).map((n,i)=>`<button class="opt" type="button" data-i="${i}" aria-pressed="${wn.has(i)}">${esc(T(n))}</button>`).join('');
+ $$('.wpane').forEach(p=>p.classList.toggle('on',+p.dataset.s===ws));
+ $$('.wsteps span').forEach((x,i)=>x.classList.toggle('on',i<=ws));
+ $('wBack').style.visibility=ws?'visible':'hidden';
+ $('wNext').textContent=T(ws===3?D.again:D.next);
+ $('wNext').disabled=ws===0&&wt<0;$('wNext').style.opacity=$('wNext').disabled?.5:1;
+ if(ws===3)deck();
+}
+const msg=()=>{const l=[T(D.qhi)];if(val('qOrg'))l.push(T(D.qorg)+": "+val('qOrg'));if(wt>=0)l.push(T(D.qtype)+": "+T(types[wt]));l.push(T(D.qcountry)+": "+$('qCountry').value);if(val('qSize'))l.push(T(D.qsize)+": "+val('qSize'));const ns=picked();if(ns.length)l.push(T(D.qneeds)+": "+ns.join(LI===0?"، ":", "));if(val('qName'))l.push(T(D.qname)+": "+val('qName'));return l.join("\n")};
+$('wType').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const i=+b.dataset.i;if(i!==wt){wt=i;wn.clear()}ws=1;wpaint()});
+$('wNeeds').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const i=+b.dataset.i;wn.has(i)?wn.delete(i):wn.add(i);b.setAttribute('aria-pressed',wn.has(i))});
+$('wNext').onclick=()=>{if(ws===3){ws=0;wt=-1;wn.clear();['qOrg','qSize','qName'].forEach(i=>$(i).value='')}else ws++;wpaint()};
+$('wBack').onclick=()=>{if(ws>0)ws--;wpaint()};
+$('qWa').onclick=()=>window.open("https://wa.me/905432295764?text="+encodeURIComponent(msg()),"_blank","noopener");
+$('qMail').onclick=()=>{location.href="mailto:info@managesmarter.app?subject="+encodeURIComponent(T(D.qsub))+"&body="+encodeURIComponent(msg())};
 function paint(){
  const h=document.documentElement;h.lang=L[LI];h.dir=LI===0?"rtl":"ltr";document.title=T(D.title);
  $$("[data-i]").forEach(e=>{const v=D[e.dataset.i];if(v)e.textContent=T(v)});
@@ -372,7 +445,7 @@ function paint(){
  $('bento').innerHTML=core.map((c,i)=>`<div class="card rv vis">${i?'':'<div class="orbit"><i></i></div>'}<h3>${esc(T(c[0]))}</h3><p class="small" style="margin:0">${esc(T(c[1]))}</p></div>`).join('');
  $('ba').innerHTML=ba.map(r=>`<div class="rv vis"><span>${esc(T(r[0]))}</span><em>←</em><span>${esc(T(r[1]))}</span></div>`).join('');
  $('trust').innerHTML=trust.map(t=>`<div class="card rv vis"><h3>${esc(T(t[0]))}</h3><p class="small" style="margin:0">${esc(T(t[1]))}</p></div>`).join('');
- const sel=$('qType'),sv=sel.selectedIndex;sel.innerHTML=types.map(t=>`<option>${esc(T(t))}</option>`).join('');sel.selectedIndex=Math.max(0,sv);
+ $('regions').innerHTML=countries.slice(0,3).map(c=>`<div class="region"><i></i>${esc(T(c))}</div>`).join('');const sel=$('qCountry'),sv=sel.selectedIndex;sel.innerHTML=countries.map(c=>`<option>${esc(T(c))}</option>`).join('');sel.selectedIndex=Math.max(0,sv);wpaint();
  show(cur,true);
 }
 $$(".langs button").forEach(b=>b.onclick=()=>{LI=L.indexOf(b.dataset.l);try{localStorage.setItem("ms_lang",L[LI])}catch(e){}paint()});
@@ -381,10 +454,6 @@ $('yr').textContent=new Date().getFullYear();
 paint();auto();
 first=false;
 
-const v=id=>($(id).value||"").trim();
-const msg=()=>{const l=[T(D.qhi)];if(v('qOrg'))l.push(T(D.qorg)+": "+v('qOrg'));l.push(T(D.qtype)+": "+$('qType').value);if(v('qSize'))l.push(T(D.qsize)+": "+v('qSize'));if(v('qName'))l.push(T(D.qname)+": "+v('qName'));return l.join("\n")};
-$('f').addEventListener('submit',e=>{e.preventDefault();window.open("https://wa.me/905432295764?text="+encodeURIComponent(msg()),"_blank","noopener")});
-$('qMail').onclick=()=>{location.href="mailto:info@managesmarter.app?subject="+encodeURIComponent(T(D.qsub))+"&body="+encodeURIComponent(msg())};
 
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
 $$('.rv.vis').forEach(e=>e.classList.remove('vis'));
